@@ -1,0 +1,1 @@
+Nesta seção você poderá visualizar as Dailys realizadas ao longo do projeto.
