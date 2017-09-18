@@ -14,7 +14,7 @@
 
 **Anexo:** Link para o Board do projeto - https://trello.com/b/AxiRGa9x/atividades
 
-**--------------------------------------------------------------------------------------------------------------------------**
+**----------------------------------------------------------------------------------------------------------------------**
 
 **Daily Meeting - 14-09-2017**
 
@@ -32,9 +32,9 @@ Gilmar - Pegou a estória01 para desenvolvimento.
 José - Não participou da reunião pois não paga Paps, alinhei com o Awdren fazer reunião em separado com o mesmo.
 Eduardo - Irá testar o sistema legado enquanto não possui atividades prontas para testes.
 
-**Anexo:** Link para o Board do projeto - https://trello.com/b/AxiRGa9x/atividades
+**Anexo:** Link para o Board do projeto - https://trello.com/c/bghzYih1/3-sprint-1
 
-**--------------------------------------------------------------------------------------------------------------------------**
+**---------------------------------------------------------------------------------------------------------------------**
 
 **Daily Meeting - 15-09-2017**
 
@@ -52,5 +52,5 @@ Gilmar - atualizou dump do projeto, modificou a tabela de férias, inseriu as co
 José - Não pegou atividade. Pelo fato de ter sido inserido depois no time já que não paga Paps então teve uma indefinição até sua entrada de fato.
 Eduardo - Não conseguiu trabalhar na atividade, teve que focar em outras disciplinas.
 
-**Anexo:** Link para o Board do projeto - https://trello.com/b/AxiRGa9x/atividades
+**Anexo:** Link para o Board do projeto - https://trello.com/c/bghzYih1/3-sprint-1
 
