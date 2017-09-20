@@ -54,3 +54,48 @@ Eduardo - Não conseguiu trabalhar na atividade, teve que focar em outras discip
 
 **Anexo:** Link para o Board do projeto - https://trello.com/c/bghzYih1/3-sprint-1
 
+**---------------------------------------------------------------------------------------------------------------------**
+
+**Daily Meeting - 18-09-2017**
+
+**Meta:** Foi realizada a Daily Meeting 03 
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da sprint.
+
+**Participantes e responsabilidades:** Sandro - Scrum Master, Gilmar - Desenvolvedor, Liliane - Desenvolvedor, Eduardo - Tester.
+
+**Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
+
+**Observações gerais:**
+Liliane - Está trabalhando na atividade e dando feedback, estória 03. 
+Pegou a história 7 por ser similar à 3. 
+Gilmar - Trabalhando na estória 01 
+José - Não conseguiu trabalhar na atividade
+Eduardo - Não conseguiu trabalhar na atividade
+
+**Anexo:** Link para o Board do projeto - https://trello.com/c/bghzYih1/3-sprint-1
+
+**---------------------------------------------------------------------------------------------------------------------**
+
+**Daily Meeting - 19-09-2017**
+
+**Meta:** Foi realizada a Daily Meeting 04 
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da sprint.
+
+**Participantes e responsabilidades:** Sandro - Scrum Master, Gilmar - Desenvolvedor, Liliane - Desenvolvedor, Eduardo - Tester.
+
+**Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
+
+**Observações gerais:**
+Liliane - [Ontem] - Alterou a interface do visualizar férias 
+          [Hoje] - Está trabalhando na habilitação da funcionalidade para o perfil TAD 
+Gilmar - [Ontem] - Alterou a interface da tela registrar férias e criou a funcionalidade de registro de férias 
+         [Hoje] - Irá trabalhar na estória 5  
+José - Não trabalhou na atividade de DEV, disse que não tem experiência com Web 
+       **Deleguei a tarefa para a Lilian**
+Eduardo - [Ontem] - Não trabalhou na atividade de teste 
+          [Hoje] - Irá testar as estórias 01, 03, 06 e 07 
+          [Impedimentos] - Máquina Linux deu problema no grub e perdeu a máquina virtual, teve que reinstalar o ambiente. 
+
+**Anexo:** Link para o Board do projeto - https://trello.com/c/bghzYih1/3-sprint-1
