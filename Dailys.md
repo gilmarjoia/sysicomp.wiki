@@ -88,6 +88,7 @@ Eduardo - Não conseguiu trabalhar na atividade
 **Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
 
 **Observações gerais:**
+
 Liliane - [Ontem] - Alterou a interface do visualizar férias<br> 
           [Hoje] - Está trabalhando na habilitação da funcionalidade para o perfil TAD<br> 
 Gilmar - [Ontem] - Alterou a interface da tela registrar férias e criou a funcionalidade de registro de férias 
