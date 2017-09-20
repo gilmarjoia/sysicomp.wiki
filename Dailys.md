@@ -89,13 +89,13 @@ Eduardo - Não conseguiu trabalhar na atividade
 
 **Observações gerais:**
 
-Liliane - [Ontem] - Alterou a interface do visualizar férias<br> 
-          [Hoje] - Está trabalhando na habilitação da funcionalidade para o perfil TAD<br> 
-Gilmar - [Ontem] - Alterou a interface da tela registrar férias e criou a funcionalidade de registro de férias 
+**Liliane** - [Ontem] - Alterou a interface do visualizar férias
+          [Hoje] - Está trabalhando na habilitação da funcionalidade para o perfil TAD
+**Gilmar** - [Ontem] - Alterou a interface da tela registrar férias e criou a funcionalidade de registro de férias 
          [Hoje] - Irá trabalhar na estória 5  
-José - Não trabalhou na atividade de DEV, disse que não tem experiência com Web 
+**José** - Não trabalhou na atividade de DEV, disse que não tem experiência com Web 
        **Deleguei a tarefa para a Liliane**
-Eduardo - [Ontem] - Não trabalhou na atividade de teste 
+**Eduardo** - [Ontem] - Não trabalhou na atividade de teste 
           [Hoje] - Irá testar as estórias 01, 03, 06 e 07 
           [Impedimentos] - Máquina Linux deu problema no grub e perdeu a máquina virtual, teve que reinstalar o ambiente. 
 
