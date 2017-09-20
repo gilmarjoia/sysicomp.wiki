@@ -26,11 +26,11 @@
 
 **Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
 
-**Observações gerais:**
-Liliane - Pegou a estória03 para desenvolvimento.
-Gilmar - Pegou a estória01 para desenvolvimento.
-José - Não participou da reunião pois não paga Paps, alinhei com o Awdren fazer reunião em separado com o mesmo.
-Eduardo - Irá testar o sistema legado enquanto não possui atividades prontas para testes.
+**Observações gerais:**<br>
+**Liliane** - Pegou a estória03 para desenvolvimento.<br>
+**Gilmar** - Pegou a estória01 para desenvolvimento.<br>
+**José** - Não participou da reunião pois não paga Paps, alinhei com o Awdren fazer reunião em separado com o mesmo.<br>
+**Eduardo** - Irá testar o sistema legado enquanto não possui atividades prontas para testes.<br>
 
 **Anexo:** Link para o Board do projeto - https://trello.com/c/bghzYih1/3-sprint-1
 
@@ -46,11 +46,11 @@ Eduardo - Irá testar o sistema legado enquanto não possui atividades prontas p
 
 **Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
 
-**Observações gerais:**
-Liliane - Não conseguiu trabalhar na atividade. Impedimento: Estava com febre, acabou não indo para a aula na sexta também.
-Gilmar - atualizou dump do projeto, modificou a tabela de férias, inseriu as colunas decimoTerceiro e adiantamentoSalario, ambas do tipo Boolean.
-José - Não pegou atividade. Pelo fato de ter sido inserido depois no time já que não paga Paps então teve uma indefinição até sua entrada de fato.
-Eduardo - Não conseguiu trabalhar na atividade, teve que focar em outras disciplinas.
+**Observações gerais:**<br>
+**Liliane** - Não conseguiu trabalhar na atividade. Impedimento: Estava com febre, acabou não indo para a aula na sexta também.<br>
+**Gilmar** - atualizou dump do projeto, modificou a tabela de férias, inseriu as colunas decimoTerceiro e adiantamentoSalario, ambas do tipo Boolean.<br>
+**José** - Não pegou atividade. Pelo fato de ter sido inserido depois no time já que não paga Paps então teve uma indefinição até sua entrada de fato.<br>
+**Eduardo** - Não conseguiu trabalhar na atividade, teve que focar em outras disciplinas.<br>
 
 **Anexo:** Link para o Board do projeto - https://trello.com/c/bghzYih1/3-sprint-1
 
