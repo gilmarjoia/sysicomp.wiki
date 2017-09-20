@@ -66,12 +66,12 @@ Eduardo - Não conseguiu trabalhar na atividade, teve que focar em outras discip
 
 **Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
 
-**Observações gerais:**
-Liliane - Está trabalhando na atividade e dando feedback, estória 03. 
-Pegou a história 7 por ser similar à 3. 
-Gilmar - Trabalhando na estória 01 
-José - Não conseguiu trabalhar na atividade
-Eduardo - Não conseguiu trabalhar na atividade
+**Observações gerais:**<br> 
+**Liliane** - Está trabalhando na atividade e dando feedback, estória 03.<br> 
+Pegou a história 7 por ser similar à 3.<br>  
+**Gilmar** - Trabalhando na estória 01.<br>  
+**José** - Não conseguiu trabalhar na atividade<br> 
+**Eduardo** - Não conseguiu trabalhar na atividade<br> 
 
 **Anexo:** Link para o Board do projeto - https://trello.com/c/bghzYih1/3-sprint-1
 
@@ -89,14 +89,14 @@ Eduardo - Não conseguiu trabalhar na atividade
 
 **Observações gerais:**<br>
 
-**Liliane** - [Ontem] - Alterou a interface do visualizar férias<br>
-          [Hoje] - Está trabalhando na habilitação da funcionalidade para o perfil TAD<br>
-**Gilmar** - [Ontem] - Alterou a interface da tela registrar férias e criou a funcionalidade de registro de férias <br>
-         [Hoje] - Irá trabalhar na estória 5  <br>
-**José** - Não trabalhou na atividade de DEV, disse que não tem experiência com Web <br>
+**Liliane** - [Ontem] - Alterou a interface do visualizar férias.<br>
+          [Hoje] - Está trabalhando na habilitação da funcionalidade para o perfil TAD.<br>
+**Gilmar** - [Ontem] - Alterou a interface da tela registrar férias e criou a funcionalidade de registro de férias.<br>
+         [Hoje] - Irá trabalhar na estória 5.<br>
+**José** - Não trabalhou na atividade de DEV, disse que não tem experiência com Web.<br>
        **Deleguei a tarefa para a Liliane**<br>
-**Eduardo** - [Ontem] - Não trabalhou na atividade de teste <br>
-          [Hoje] - Irá testar as estórias 01, 03, 06 e 07 <br>
+**Eduardo** - [Ontem] - Não trabalhou na atividade de teste.<br>
+          [Hoje] - Irá testar as estórias 01, 03, 06 e 07.<br>
           [Impedimentos] - Máquina Linux deu problema no grub e perdeu a máquina virtual, teve que reinstalar o ambiente.<br>
 
 **Anexo:** Link para o Board do projeto - https://trello.com/c/bghzYih1/3-sprint-1
