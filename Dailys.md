@@ -100,3 +100,30 @@ Pegou a história 7 por ser similar à 3.<br>
           [Impedimentos] - Máquina Linux deu problema no grub e perdeu a máquina virtual, teve que reinstalar o ambiente.<br>
 
 **Anexo:** Link para o Board do projeto - https://trello.com/c/bghzYih1/3-sprint-1
+
+**-----------------------------------------------------------------------------------------------------------**
+
+**Daily Meeting - 20-09-2017**
+
+**Meta:** Foi realizada a Daily Meeting 05 
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da sprint.
+
+**Participantes e responsabilidades:** Sandro - Scrum Master, Gilmar - Desenvolvedor, Liliane - Desenvolvedor, Eduardo - Tester.
+
+**Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
+
+**Observações gerais:**<br>
+
+**Liliane** - [Ontem] - Começou as atividades da estória 04<br>
+              [Hoje] Continuou nas atividades da estória 04<br>
+**Gilmar** - [Ontem] - Começou as atividades da estória 05<br>
+             [Hoje] - Continuou nas atividades da estória 05<br>
+**José** - [Ontem]Trabalhou na estória 8<br>
+           [Hoje]Não conseguiu finalizar a atividade. Fez apenas a função que retorna os dados.<br> 
+                 Tive que puxar a atividade para mim.<br>
+**Eduardo** - [Ontem] - Fez os testes da sprint. Casos de testes cadastrados na pasta do projeto.<br>
+              [Hoje] - Irá continuar os testes e cadastrar os issues no github<br>
+<br>
+
+**Anexo:** Link para o Board do projeto - https://trello.com/c/bghzYih1/3-sprint-1
