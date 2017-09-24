@@ -22,7 +22,7 @@
  usufruto de férias registradas por um servidor - Peso 2**<br>
 **8-Secretária deseja visualizar se o período do usufruto das férias do servidor está próximo de expirar 
 para maior controle do gozo de férias pelos servidores - Peso 3**<br>
-**Total de pontos da Sprint**<br>
+**Total de pontos da Sprint**<br><br>
 Effort Sprint - 19 pontos<br>
 <br>
 **Issues Cadastrados**
