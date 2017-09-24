@@ -11,7 +11,7 @@
 **Alterações no planejamento inicial:** Inicialmente tínhamos criado um servidor particular, porém o mesmo ficou inoperante. Para solucionar o problema pegamos uma permissão com o professor Bruno instalação do projeto no servidor Curupira.
 
 **Observações gerais:**<br>
-**Estórias entregues:**
+**Estórias entregues:**<br>
 **1-TAD/Professor desejo registrar minhas férias oficiais informando o adiantamento dos 50% do 13 e adiantamento do próximo salário - Peso 3**<br>
 **2-TAD/Professor desejo registrar minhas férias Oficiais/Usufruto - Peso 2**<br>
 **3-TAD/Professor desejo visualizar minhas férias- Peso 1**<br>
