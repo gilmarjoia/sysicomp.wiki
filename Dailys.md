@@ -198,6 +198,6 @@ Effort Sprint - 19 pontos<br>
 **Minhas Férias aparece 0 ou 1 ao invés de Sim ou Não**<br>
 #1 by pneduardo1989 was closed 2 days ago<br> 
 
-**Anexo:** Link aplicação: curupira.icomp.ufam.edu.br/sysicomp/backend/web/index.php
-**User para Login[CPF]:** 878.832.797-34
-**Senha:** Utp102030
+**Link aplicação:** curupira.icomp.ufam.edu.br/sysicomp/backend/web/index.php<br>
+**User para Login[CPF]:** 878.832.797-34<br>
+**Senha:** Utp102030<br>
