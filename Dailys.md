@@ -181,8 +181,7 @@ Pegou a história 7 por ser similar à 3.<br>
 para maior controle do gozo de férias pelos servidores - Peso 3**<br>
 **Total de pontos da Sprint**<br>
 Effort Sprint - 19 pontos<br>
-<br><br>
-
+<br>
 **Issues Cadastrados**
 
 **Possível solicitar férias diferentes em períodos iguais**<br>
