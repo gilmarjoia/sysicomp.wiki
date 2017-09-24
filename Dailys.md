@@ -179,7 +179,7 @@ Pegou a história 7 por ser similar à 3.<br>
  usufruto de férias registradas por um servidor - Peso 2**<br>
 **8-Secretária deseja visualizar se o período do usufruto das férias do servidor está próximo de expirar 
 para maior controle do gozo de férias pelos servidores - Peso 3**<br>
-** Total de pontos da Sprint **<br>
+**Total de pontos da Sprint**<br>
 Effort Sprint - 19 pontos<br>
 <br><br>
 
@@ -187,17 +187,17 @@ Effort Sprint - 19 pontos<br>
 
 **Possível solicitar férias diferentes em períodos iguais**<br>
 #5 opened 2 days ago by pneduardo1989 <br>
-** Férias do tipo usufruto podendo solicitar 13º e prox salário**<br>
+**Férias do tipo usufruto podendo solicitar 13º e prox salário**<br>
 #3 opened 3 days ago by pneduardo1989 <br> 
-** Registrar vários períodos de férias oficiais**<br>
+**Registrar vários períodos de férias oficiais**<br>
 #2 opened 3 days ago by pneduardo1989 <br>
 **Atalhos não redirecionam para as páginas solicitadas**<br>
 #6 by gilmarjoia was closed a day ago <br>
 **Férias oficias podem ser apagadas por professor e TAD**<br>
 #4 by pneduardo1989 was closed 2 days ago <br>
-** Minhas Férias aparece 0 ou 1 ao invés de Sim ou Não**<br>
+**Minhas Férias aparece 0 ou 1 ao invés de Sim ou Não**<br>
 #1 by pneduardo1989 was closed 2 days ago<br> 
 
 **Anexo:** Link aplicação: curupira.icomp.ufam.edu.br/sysicomp/backend/web/index.php
-** User para Login[CPF]:** 878.832.797-34
-** Senha:** Utp102030
+**User para Login[CPF]:** 878.832.797-34
+**Senha:** Utp102030
