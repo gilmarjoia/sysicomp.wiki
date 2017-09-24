@@ -127,3 +127,30 @@ Pegou a história 7 por ser similar à 3.<br>
 <br>
 
 **Anexo:** Link para o Board do projeto - https://trello.com/c/bghzYih1/3-sprint-1
+
+**-----------------------------------------------------------------------------------------------------------**
+
+**Daily Meeting - 21-09-2017**
+
+**Meta:** Foi realizada a Daily Meeting 05 
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da sprint.
+
+**Participantes e responsabilidades:** Sandro - Scrum Master, Gilmar - Desenvolvedor, Liliane - Desenvolvedor, Eduardo - Tester.
+
+**Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
+
+**Observações gerais:**<br>
+
+**Liliane** - [Ontem] - Continuou as atividades da estória 04<br>
+              [Hoje] Finalizou as atividades da estória 04<br>
+**Gilmar** - [Ontem] - Continuou as atividades da estória 05<br>
+             [Hoje] - Finalizou atividades da estória 05<br>
+                      Finalizou atividades da estória 08<br>
+**José** - [Ontem]Não finalizou a estória 8<br>
+           [Hoje]Não trabalhou em nenhuma atividade. A atividade do José deleguei para o Gilmar<br> 
+**Eduardo** - [Ontem] - Fez os testes da sprint. Issues criados no projeto no GitHub.<br>
+              [Hoje] - Irá continuar os testes e fechar os issues já fixados. Criará o servidor para validação da release<br>
+<br>
+
+**Anexo:** Link para o Board do projeto - https://trello.com/c/bghzYih1/3-sprint-1
