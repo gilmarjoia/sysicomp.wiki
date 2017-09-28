@@ -12,7 +12,7 @@
 
 **Observações gerais:** SprintBacklog enviada aos professores.
 
-**Anexo:** Link para o Board do projeto - https://trello.com/b/AxiRGa9x/atividades
+**Anexo:** Link para o Board do projeto - https://trello.com/b/AxiRGa9x/atividades<br>
 
 **-----------------------------------------------------------------------------------------------------------**
 
@@ -57,4 +57,4 @@
 **[Hoje] -** Continua na estória 10 - Atividade adicionar o menu de edição de frequências na aplicação.<br> 
 
 **Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2<br>
-**--------------------------------------------------------------------------------------------------------**
+**-----------------------------------------------------------------------------------------------------------**
