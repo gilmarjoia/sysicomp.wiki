@@ -35,8 +35,6 @@
 **Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2
 **-----------------------------------------------------------------------------------------------------------**
 
-**-----------------------------------------------------------------------------------------------------------**
-
 **Daily Meeting - 26-09-2017**
 
 **Meta:** Foi realizada a Daily Meeting 02
@@ -48,15 +46,15 @@
 **Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
 
 **Observações gerais:**<br>
-**Liliane** - **[Ontem] -** Continua na estória09 - Atividade modificar o banco para a inserção da tabela de frequências.<br>
-**[Hoje] - Continuará na estória09 - Atividade modificar o banco para a inserção da tabela de frequências.**
+**Liliane - **[Ontem] -** Continua na estória09 - Atividade modificar o banco para a inserção da tabela de frequências.<br>
+**[Hoje] -** Continuará na estória09 - Atividade modificar o banco para a inserção da tabela de frequências.
 <br>
-**Sandro** - **[Ontem] - ** Fez o plano de testes da Sprint02.<br>
+**Sandro - [Ontem] - ** Fez o plano de testes da Sprint02.<br>
 <br>
 **[Hoje] - Continuará os testes exploratórios. **<br>
-**José** - **[Ontem] - ** Continua na estória 11 - Atividade modificar o banco para a inserção da tabela de ocorrências.<br>
+**José - **[Ontem] - ** Continua na estória 11 - Atividade modificar o banco para a inserção da tabela de ocorrências.<br>
 **[Hoje] - ** Continua na estória 11 - Atividade modificar o banco para a inserção da tabela de ocorrências.<br> 
-**Eduardo** - **[Ontem]** - Continua na estória 10 - Atividade adicionar o menu de edição de frequências na aplicação.<br>
+**Eduardo - **[Ontem]** - Continua na estória 10 - Atividade adicionar o menu de edição de frequências na aplicação.<br>
 **[Hoje] - ** Continua na estória 10 - Atividade adicionar o menu de edição de frequências na aplicação.<br> 
 
 **Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2
