@@ -41,7 +41,7 @@
 
 **Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da sprint.
 
-**Participantes e responsabilidades:** Gilmar - Scrum Master, Eduardo - Desenvolvedor, Liliane - Desenvolvedor, Sandro - Tester.**
+**Participantes e responsabilidades:** Gilmar - Scrum Master, Eduardo - Desenvolvedor, Liliane - Desenvolvedor, Sandro - Tester.
 
 **Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
 
@@ -57,4 +57,4 @@
 **[Hoje] -** Continua na estória 10 - Atividade adicionar o menu de edição de frequências na aplicação.<br> 
 
 **Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2<br>
-**-----------------------------------------------------------------------------------**
+**--------------------------------------------------------------------------------------------------------**
