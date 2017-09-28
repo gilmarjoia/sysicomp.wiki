@@ -56,5 +56,5 @@
 **Eduardo - [Ontem]** - Continua na estória 10 - Atividade adicionar o menu de edição de frequências na aplicação.<br>
 **[Hoje] -** Continua na estória 10 - Atividade adicionar o menu de edição de frequências na aplicação.<br> 
 
-**Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2
+**Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2<br>
 **-----------------------------------------------------------------------------------**
