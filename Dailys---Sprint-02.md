@@ -1,0 +1,40 @@
+**Nesta seção você poderá visualizar as Dailys realizadas ao longo do projeto.**
+
+**Sprint Planning  - 25-09-2017**
+
+**Meta:** Foi realizado o Sprint Planning da Sprint 02
+
+**Estratégia:** Quebramos as histórias criadas e definidas para a Sprint02 em atividades e delegamos para os responsáveis pela execução.
+
+**Participantes e responsabilidades:** Gilmar - Scrum Master, Eduardo - Desenvolvedor, Liliane - Desenvolvedor, Sandro - Tester.
+
+**Alterações no planejamento inicial:
+
+**Observações gerais:** SprintBacklog enviada aos professores.
+
+**Anexo:** Link para o Board do projeto - https://trello.com/b/AxiRGa9x/atividades
+
+**-----------------------------------------------------------------------------------------------------------**
+
+**Daily Meeting - 25-09-2017**
+
+**Meta:** Foi realizada a Daily Meeting 01
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da sprint.
+
+**Participantes e responsabilidades:** Gilmar - Scrum Master, Eduardo - Desenvolvedor, Liliane - Desenvolvedor, Sandro - Tester.**
+
+**Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
+
+**Observações gerais:**<br>
+**Liliane** - Pegou a estória09 para desenvolvimento.<br>
+**Sandro**  - Irá testar o sistema legado enquanto não possui atividades prontas para testes e issues já fixados.<br>
+**José**    - Pegou a estória 11 para desenvolvimento<br>
+**Eduardo** - Pegou a estória 10 para desenvolvimento<br>
+
+**Anexo:** Link para o Board do projeto - https://trello.com/c/bghzYih1/3-sprint-1
+
+**-----------------------------------------------------------------------------------------------------------**
+
+
+
