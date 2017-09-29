@@ -57,7 +57,7 @@
 **[Hoje] -** Continua na estória 10 - Atividade adicionar o menu de edição de frequências na aplicação.<br> 
 
 **Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2<br>
-**-----------------------------------------------------------------------------------------------------------**
+
 **-----------------------------------------------------------------------------------------------------------**
 
 **Daily Meeting - 27-09-2017**
@@ -77,7 +77,36 @@
 **Sandro - [Ontem] -** Fez o plano de testes da Sprint02.<br>
 **[Hoje] -** Continuará os testes exploratórios.<br>
 **José - [Ontem] -** Continua na estória 11 - Atividade modificar o banco para a inserção da tabela de ocorrências.<br>
-**[Hoje] -** Continua na estória 11 - Atividade modificar o banco para a inserção da tabela de ocorrências.<br> 
+**[Hoje] -** (*) Continua na estória 11 - Atividade modificar o banco para a inserção da tabela de ocorrências.<br> 
+**Eduardo - [Ontem]** - Continua na estória 10 - Atividade adicionar o menu de edição de frequências na aplicação.<br>
+**[Hoje] -** Continua na estória 10 - Atividade adicionar o menu de edição de frequências na aplicação.<br> 
+
+**Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2<br>
+**-----------------------------------------------------------------------------------------------------------**
+
+**-----------------------------------------------------------------------------------------------------------**
+
+**Daily Meeting - 28-09-2017**
+
+**Meta:** Foi realizada a Daily Meeting 04
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da sprint.
+
+**Participantes e responsabilidades:** Gilmar - Scrum Master, Eduardo - Desenvolvedor, Liliane - Desenvolvedor, Sandro - Tester.
+
+**Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
+
+**Observações gerais:**<br>
+**Liliane - [Ontem] -** Entregou - Atividade 9.1 - Modificar o banco para a inserção da tabela de frequencias<br>
+9.1 - Modificar o banco para a inserção da tabela de frequencias<br>
+9.3 - Adicionar a rotina para contemplar a opção de registro de frequência
+**[Hoje] -** (*) - Continuará na estória09 - 9.2 - Adicionar o menu de registro de frequências na aplicação
+<br>
+**Sandro - [Ontem] -** Fez o plano de testes da Sprint02.<br>
+**[Hoje] -** Continuará os testes exploratórios.<br>
+**José - [Ontem] -** Entregou a Atividade 11.1 - modificar o banco para a inserção da tabela de ocorrências.<br>
+Entregou a Atividade 11.3 - Adicionar a rotina para contemplar a opção de registro de ocorrências.<br>
+**[Hoje] -** (*) - Continuará na estória 11 - 11.2 - Adicionar o menu de registro de ocorrências na aplicação <br> 
 **Eduardo - [Ontem]** - Continua na estória 10 - Atividade adicionar o menu de edição de frequências na aplicação.<br>
 **[Hoje] -** Continua na estória 10 - Atividade adicionar o menu de edição de frequências na aplicação.<br> 
 
