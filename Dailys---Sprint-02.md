@@ -84,8 +84,6 @@
 **Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2<br>
 **-----------------------------------------------------------------------------------------------------------**
 
-**-----------------------------------------------------------------------------------------------------------**
-
 **Daily Meeting - 28-09-2017**
 
 **Meta:** Foi realizada a Daily Meeting 04
@@ -112,3 +110,31 @@ Entregou a Atividade 11.3 - Adicionar a rotina para contemplar a opção de regi
 
 **Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2<br>
 **-----------------------------------------------------------------------------------------------------------**
+
+**-----------------------------------------------------------------------------------------------------------**
+
+**Daily Meeting - 03-10-2017**
+
+**Meta:** Foi realizada a Daily Meeting 07
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da sprint.
+
+**Participantes e responsabilidades:** Gilmar - Scrum Master, Eduardo - Desenvolvedor, Liliane - Desenvolvedor, Sandro - Tester.
+
+**Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
+
+**Observações gerais:**<br>
+**Liliane - [Ontem] -** 13.2 - Inserir grid da lista geral de frequências registradas - Modificar a cor do grid<br>
+**[Hoje] -** (*) - Continuará na estória 13 - 13.2 - Adicionar o menu de registro de frequências na aplicação
+<br>
+**Sandro - [Ontem] -** Atualizou o plano de testes e casos de testes, incluindo os casos de testes referente as ocorrências. Sprint02.<br>
+**[Hoje] -** Atualizar os issues, e executar os casos de testes das ocorrências.<br>
+**José - [Ontem] -** Nenhuma entrega realizada<br>
+**[Hoje] -** (*) - Corrigir os issues abertos em seu nome<br> 
+**Eduardo - [Ontem]** - Trabalhando na estória 9.3 - Adicionar a rotina para contemplar a opção de registro de frequência.<br>
+**[Hoje] -** Entregou a estória 9.3 Adicionar a rotina para contemplar a opção de registro de frequência.<br> 
+
+**Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2<br>
+**-----------------------------------------------------------------------------------------------------------**
+
+
