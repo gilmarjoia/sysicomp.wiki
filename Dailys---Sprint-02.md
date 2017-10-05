@@ -183,4 +183,48 @@ Entregou a Atividade 11.3 - Adicionar a rotina para contemplar a opção de regi
 **Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2<br>
 **-----------------------------------------------------------------------------------------------------------**
 
+**Daily Meeting - 04-10-2017**
 
+**Meta:** Foi realizada a Daily Meeting 08
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da sprint.
+
+**Participantes e responsabilidades:** Gilmar - Scrum Master, Eduardo - Desenvolvedor, Liliane - Desenvolvedor, Sandro - Tester.
+
+**Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
+
+**Observações gerais:**<br>
+**Liliane - [Ontem] -** - (**) Continuará na atividade 13.2 - Inserir grid da lista geral de frequências registradas - Modificar a cor do grid<br>
+**[Hoje] -** (*) - Finalizou a estória 13 - Inserir grid da lista geral de frequências registradas - Modificar a cor do grid<br>
+**Sandro - [Ontem] -** Atualizei os issues do projeto.<br>
+**[Hoje] -** Continua os testes nas entregas realizadas com relação a frequência e validação de correções de ocorrências<br>
+**José - [Ontem] -** Nenhuma entrega realizada por conta de o time ter engargalado na entrega do módulo frequência<br>
+**[Hoje] -** (*) - Corrigir os issues abertos em seu nome<br> 
+**Eduardo - [Ontem]** - Pegou a atividade 9.4 - Adicionar a opção de menu - detalhe da frequência do professor.<br>
+**[Hoje] -** Entregou a atividade 9.4 - Adicionar a opção de menu - detalhe da frequência do professor.<br> 
+
+**Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2<br>
+**-----------------------------------------------------------------------------------------------------------**
+
+**Daily Meeting - 05-10-2017**
+
+**Meta:** Foi realizada a Daily Meeting 09
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da sprint.
+
+**Participantes e responsabilidades:** Gilmar - Scrum Master, Eduardo - Desenvolvedor, Liliane - Desenvolvedor, Sandro - Tester.
+
+**Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
+
+**Observações gerais:**<br>
+**Liliane - [Ontem] -** - (**) Pegou a estória 15 - 15.1 - Adicionar menu de visualização de minhas frequências.<br>
+**[Hoje] -** (*) - Pegou a atividade - 15.2 - Inserir grid da lista geral de minhas frequências agendadas - Modificar a cor do grid<br>
+**Sandro - [Ontem] -** Atualizei os issues do projeto.<br>
+**[Hoje] -** Continua os testes nas entregas realizadas com relação a frequência e validação de correções de ocorrências<br>
+**José - [Ontem] -** Nenhuma entrega realizada por conta de o time ter engargalado na entrega do módulo frequência<br>
+**[Hoje] -** (*) - Corrigir os issues abertos em seu nome<br> 
+**Eduardo - [Ontem]** - Pegou a estória 17 - 17.1 - Adicionar funcionalidade para deletar frequência de determinado professor<br>
+**[Hoje] -** (*) - Continua na atividade 17.1 - Adicionar funcionalidade para deletar frequência de determinado professor<br> 
+
+**Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2<br>
+**-----------------------------------------------------------------------------------------------------------**
