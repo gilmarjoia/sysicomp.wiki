@@ -111,7 +111,30 @@ Entregou a Atividade 11.3 - Adicionar a rotina para contemplar a opção de regi
 **Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2<br>
 **-----------------------------------------------------------------------------------------------------------**
 
-**-----------------------------------------------------------------------------------------------------------**
+
+**Daily Meeting - 02-10-2017**
+
+**Meta:** Foi realizada a Daily Meeting 06
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da sprint.
+
+**Participantes e responsabilidades:** Gilmar - Scrum Master, Eduardo - Desenvolvedor, Liliane - Desenvolvedor, Sandro - Tester.
+
+**Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
+
+**Observações gerais:**<br>
+**Liliane - [Ontem] -** 13.2 - Inserir grid da lista geral de frequências registradas - Modificar a cor do grid.<br>
+**[Hoje] -** (*) - Continuará na estória 13 - 13.2 - Inserir grid da lista geral de frequências registradas - Modificar a cor do grid.
+<br>
+**Sandro - [Ontem] -** Atualizou o plano de testes e casos de testes, incluindo os casos de testes referente as frequências. Sprint02.<br>
+**[Hoje] -** Atualizar os issues, e executar os casos de testes das frequências.<br>
+**José - [Ontem] -** Trabalhou na estória 18 relacionada à ocorrências.<br>
+**[Hoje] -** Finalizou a estória 18<br> 
+**Eduardo - [Ontem]** - Trabalhando na estória 9 - Atividade 9.4 - Adicionar a opção de menu - detalhe da frequência do professor.<br>
+**[Hoje] -** Entregou a atividade da estória 9 - 9.5 - Adicionar a funcionalidade de detalhe da frequência do professor<br> 
+
+**Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2<br>
+**-----------------------------------------------------------------------------------------------------------**<br>
 
 **Daily Meeting - 03-10-2017**
 
