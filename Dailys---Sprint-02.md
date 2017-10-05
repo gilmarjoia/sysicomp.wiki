@@ -109,8 +109,31 @@ Entregou a Atividade 11.3 - Adicionar a rotina para contemplar a opção de regi
 **[Hoje] -** Continua na estória 10 - Atividade adicionar o menu de edição de frequências na aplicação.<br> 
 
 **Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2<br>
-**-----------------------------------------------------------------------------------------------------------**
+**-----------------------------------------------------------------------------------------------------------**<br>
 
+**Daily Meeting - 29-09-2017**
+
+**Meta:** Foi realizada a Daily Meeting 04
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da sprint.
+
+**Participantes e responsabilidades:** Gilmar - Scrum Master, Eduardo - Desenvolvedor, Liliane - Desenvolvedor, Sandro - Tester.
+
+**Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
+
+**Observações gerais:**<br>
+**Liliane - [Ontem] -** Começou a atividade - 9.5 - Adicionar a funcionalidade de detalhe da frequência do professor<br>
+**[Hoje] -** (*) - Entregou a atividade 9.5 com o Eduardo e continuará a 9.4 - Adicionar a opção de menu - detalhe da frequência do professor
+<br>
+**Sandro - [Ontem] -** Explorando o desenvolvimento realizada para frequências e validando estórias com a PO do projeto Mary<br>
+**[Hoje] -** Continuará os testes exploratórios.<br>
+**José - [Ontem] -** Começou a estória 14.<br>
+**[Hoje] -** (*) - Finalizou a estória 14.<br> 
+**Eduardo - [Ontem]** - (*) Continua na estória 9 - Atividade adicionar o menu de edição de frequências na aplicação.<br>
+**[Hoje] -** Entregou a atividade adicionar o menu de edição de frequências na aplicação.<br> 
+
+**Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2<br>
+**-----------------------------------------------------------------------------------------------------------**<br>
 
 **Daily Meeting - 02-10-2017**
 
