@@ -222,7 +222,8 @@ Entregou a Atividade 11.3 - Adicionar a rotina para contemplar a opção de regi
 **Sandro - [Ontem] -** Atualizei os issues do projeto.<br>
 **[Hoje] -** Continua os testes nas entregas realizadas com relação a frequência e validação de correções de ocorrências<br>
 **José - [Ontem] -** Nenhuma entrega realizada por conta de o time ter engargalado na entrega do módulo frequência<br>
-**[Hoje] -** (*) - Corrigir os issues abertos em seu nome<br> 
+**[Hoje] -** (*) - Corrigir os issues abertos em seu nome<br>
+               Está desenvolvendo a estória 16 - funcionalidade para replicar a frequência de determinado professor.<br> 
 **Eduardo - [Ontem]** - Pegou a estória 17 - 17.1 - Adicionar funcionalidade para deletar frequência de determinado professor<br>
 **[Hoje] -** (*) - Continua na atividade 17.1 - Adicionar funcionalidade para deletar frequência de determinado professor<br> 
 
