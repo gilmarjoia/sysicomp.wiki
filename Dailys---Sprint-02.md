@@ -217,7 +217,7 @@ Entregou a Atividade 11.3 - Adicionar a rotina para contemplar a opção de regi
 **Alterações no planejamento inicial:** Farei Dailys em separado com o José já que o mesmo não paga a disciplina de PAPs e GP.
 
 **Observações gerais:**<br>
-**Liliane - [Ontem] -** - (**) Pegou a estória 15 - 15.1 - Adicionar menu de visualização de minhas frequências.<br>
+**Liliane - [Ontem] -** - Pegou a estória 15 - 15.1 - Adicionar menu de visualização de minhas frequências.<br>
 **[Hoje] -** (*) - Pegou a atividade - 15.2 - Inserir grid da lista geral de minhas frequências agendadas - Modificar a cor do grid<br>
 **Sandro - [Ontem] -** Atualizei os issues do projeto.<br>
 **[Hoje] -** Continua os testes nas entregas realizadas com relação a frequência e validação de correções de ocorrências<br>
