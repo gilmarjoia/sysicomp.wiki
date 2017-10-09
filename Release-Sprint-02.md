@@ -26,7 +26,7 @@
 
 **Effort Sprint - 21 pontos**<br>
 
-**Issues Cadastrados**<br>
+**Issues que ficaram abertos**<br>
 
 **Possível solicitar férias diferentes em períodos iguais**<br>
 #5 opened 17 days ago by pneduardo1989<br>
