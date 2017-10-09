@@ -24,7 +24,7 @@
 **9-Secretaria deseja deletar frequencias - [Peso 1]**<br>
 **10-Secretaria deseja deletar ocorrencias - [Peso 1]**<br>
 
-Effort Sprint - 19 pontos<br>
+**Effort Sprint - 21 pontos**<br>
 
 **Issues Cadastrados**<br>
 
