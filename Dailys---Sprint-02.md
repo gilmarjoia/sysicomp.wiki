@@ -246,9 +246,9 @@ Entregou a Atividade 11.3 - Adicionar a rotina para contemplar a opção de regi
 **Sandro - [Ontem] -** Atualizei os issues do projeto.<br>
 **[Hoje] -** Continua os testes nas entregas realizadas com relação a frequência e validação de correções de ocorrências para fechamento da release.<br>
 **José - [Ontem] -** Corrigiu os issues abertos referentes às suas atividades.<br>
-**[Hoje] -** (*) - Desenvolver a estória 16<br>               
+**[Hoje] -** &nbsp;(*) - Desenvolver a estória 16<br>               
 **Eduardo - [Ontem]** - Entregou a estória 17<br>
-**[Hoje] -** (*) - Atualizar o servidor de entrega da release com a última versao desenvolvida.<br> 
+**[Hoje] -** &nbsp;(*) - Atualizar o servidor de entrega da release com a última versao desenvolvida.<br> 
 
 **Anexo:** Link para o Board do projeto - https://trello.com/c/sOXYJVvC/4-sprint-2<br>
 **-----------------------------------------------------------------------------------------------------------**
