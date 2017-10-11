@@ -16,5 +16,4 @@
 
 ### **Anexo:** 
 <p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
-<https://trello.com/b/AxiRGa9x/atividades>
 <p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
