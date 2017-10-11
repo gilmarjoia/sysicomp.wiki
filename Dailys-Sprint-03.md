@@ -5,9 +5,9 @@
 **Estratégia:** Quebramos as histórias criadas e definidas para a Sprint03 em atividades e delegamos para os responsáveis pela execução.
 
 ### **Participantes e responsabilidades** 
-<p>**Scrum Master:** Liliane Castro
-<p>**Desenvolvedores:** Gilmar Jóia, José Valente, Maurício Reis, Sandro Bessa, Vitor Sobrinho. 
-<p>**Tester:** Eduardo Nascimento.
+**Scrum Master:** Liliane Castro. <p> 
+**Desenvolvedores:** Gilmar Jóia, José Valente, Maurício Reis, Sandro Bessa, Vitor Sobrinho. <p> 
+**Tester:** Eduardo Nascimento.<p> 
 
 ### **Alterações no planejamento inicial**
 **Observações gerais:** 
