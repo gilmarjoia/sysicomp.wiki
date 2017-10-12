@@ -72,3 +72,4 @@ Farei as _Dailys_ no grupo do whatsApp com o Time, pois o José, o Maurício e o
 <p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
 <p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
 <p>[Link para o Plano de testes para a Sprint 3 realizado pelo Eduardo](https://drive.google.com/file/d/0B-Utmod0xzG3SnQwRHpGRGNpenc/view?usp=sharing)
+[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
