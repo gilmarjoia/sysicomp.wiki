@@ -48,7 +48,7 @@ Farei as _Dailys_ no grupo do whatsApp com o Time, pois o José, o Maurício e o
 
 **José Valente:**
 <p>[Ontem] - Não pôde participar do Sprint Planning e da integração dos novos membros presencialmente, mas por WhatsApp o fez.
-<p>[Hoje] - Fez as atividades: 22.3 / 22.6 / 23.2 / 28.2 / 28.1/ 29.2.
+<p>[Hoje] - Fez as atividades: 22.3 / 22.6 / 23.2 / 28.1 / 28.2 / 29.2.
 <p>[Impedimentos] - Nenhum.
 
 **Maurício Reis:**
