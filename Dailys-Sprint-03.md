@@ -17,3 +17,58 @@
 ### **Anexo:** 
 <p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
 <p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
+
+--------------------------------------------------------------------------------------------------
+
+## **Daily Meeting - 11-10-2017**
+
+**Meta:** Foi realizada a Daily Meeting 01
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da _Sprint_.
+
+### **Participantes e responsabilidades** 
+**Scrum Master:** Liliane Castro. <p> 
+**Desenvolvedores:** Gilmar Jóia, José Valente, Maurício Reis, Sandro Bessa, Vitor Sobrinho. <p> 
+**Tester:** Eduardo Nascimento.<p> 
+
+### **Alterações no planejamento inicial**
+Farei as _Dailys_ no grupo do whatsApp com o Time, pois o José, o Maurício e o Vitor não pagam disciplinas nas segundas, quartas e sexta com o restante de nós.
+
+**Observações gerais:** 
+
+**Eduardo Nascimento:**
+<p>[Ontem] - Plano de Testes. Sprint Planning,  integração dos novos membros ao time, mostrando no servidor o que estamos fazendo, explicando sobre o nosso projeto e a reunião que tivemos com a Mary na segunda-feira, dia 09 de Outubro de 2017. 
+<p>[Hoje] - Trabalhando nos casos de teste.
+<p>[Impedimentos] - Nenhum.
+
+**Gilmar Jóia:**
+<p>[Ontem] - Participou do Sprint Planning e integração dos novos membros.
+<p>[Hoje] - Iniciará a estória 21 e verificar quais Issues estão abertas.
+<p>[Impedimentos] - Nenhum.
+
+**José Valente:**
+<p>[Ontem] - Não pôde participar do Sprint Planning e da integração dos novos membros presencialmente, mas por WhatsApp o fez.
+<p>[Hoje] - Fez as atividades: 22.3 / 22.6 / 23.2 / 28.2 / 28.1/ 29.2.
+<p>[Impedimentos] - Nenhum.
+
+**Maurício Reis:**
+<p>[Ontem] - Participou do Sprint Planning e integração no projeto.
+<p>[Hoje] - Configurar conexão do Banco de Dados e iniciar as atividades 20.1 e 20.2. 
+<p>[Impedimentos] - Problemas com o IP do banco de dados.
+
+**Sandro Bessa:**
+<p>[Ontem] - Cadastrou Issues que estavam pendentes de serem cadastradas no GitHub, participou do Sprint Planning e ajudou na integração dos novos membros do time.
+<p>[Hoje] - Trabalhar nas atividades 23.1 e 23.3.
+<p>[Impedimentos] - Nenhum.
+
+**Vitor Sobrinho:**
+<p>[Ontem] - Participou do Sprint Planning e fez parte da integração no time.
+<p>[Hoje] - Preparar o computador para começar a fazer as atividades.
+<p>[Impedimentos] - Nenhum.
+
+
+
+### **Anexo:** 
+<p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+<p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
+<p>[Link para o Plano de testes para a Sprint 3 realizado pelo Eduardo](https://drive.google.com/file/d/0B-Utmod0xzG3SnQwRHpGRGNpenc/view?usp=sharing)
