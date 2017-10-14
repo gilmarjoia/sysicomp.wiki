@@ -114,8 +114,8 @@ _Obs.: Os novos casos de testes serão anexados na segunda-feira, pois o mesmo e
 <p>[Impedimentos] - Problemas de versionamento entre o GitHub e a versão do PHP utilizado.
 
 **Sandro Bessa:**
-<p>[Ontem] - 
-<p>[Hoje] - 
+<p>[Ontem] - Finalizou a atividade 23.3.
+<p>[Hoje] - Trabalhando na atividade 23.1.
 <p>[Impedimentos] - Nenhum.
 
 **Vitor Sobrinho:**
