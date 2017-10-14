@@ -73,3 +73,59 @@ Farei as _Dailys_ no grupo do whatsApp com o Time, pois o José, o Maurício e o
 <p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
 <p>[Link para o Plano de testes para a Sprint 3 realizado pelo Eduardo](https://drive.google.com/file/d/0B-Utmod0xzG3SnQwRHpGRGNpenc/view?usp=sharing)
 <p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+--------------------------------------------------------------------------------------------------
+
+## **Daily Meeting - 13-10-2017**
+
+**Meta:** Foi realizada a Daily Meeting 02
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da _Sprint_.
+
+### **Participantes e responsabilidades** 
+**Scrum Master:** Liliane Castro. <p> 
+**Desenvolvedores:** Gilmar Jóia, José Valente, Maurício Reis, Sandro Bessa, Vitor Sobrinho. <p> 
+**Tester:** Eduardo Nascimento.<p> 
+
+### **Alterações no planejamento inicial**
+A _Daily_ foi realizada no grupo do whatsApp com o Time, como o dia 12 de Outubro de 2017 é feriado, não foi considerado este dia para o projeto.
+
+**Observações gerais:** 
+
+**Eduardo Nascimento:**
+<p>[Ontem] - Trabalhou na especificação dos casos de teste.
+<p>[Hoje] - Trabalhando na execução dos testes das Issues já resolvidas pelos desenvolvedores.
+<p>[Impedimentos] - Nenhum.
+_Obs.: Os novos casos de testes serão anexados na segunda-feira, pois o mesmo está no ambiente de trabalho do Eduardo._
+
+**Gilmar Jóia:**
+<p>[Ontem] - Modificações no registro de férias para avançar na issue #2.
+<p>[Hoje] - Finalização das atividades 21.1 e 21.2.
+<p>[Impedimentos] - Nenhum.
+
+**José Valente:**
+<p>[Ontem] - Finalizou a atividade 25.1.
+<p>[Hoje] - Trabalhando na atividade 25.2.
+<p>[Impedimentos] - Problemas com o entendimento do Framework.
+
+**Maurício Reis:**
+<p>[Ontem] - Iniciou a atividade 20.1.
+<p>[Hoje] - Continua na atividade 20.1, com previsão para finalizar até segunda-feira. 
+<p>[Impedimentos] - Problemas de versionamento entre o GitHub e a versão do PHP utilizado.
+
+**Sandro Bessa:**
+<p>[Ontem] - 
+<p>[Hoje] - 
+<p>[Impedimentos] - Nenhum.
+
+**Vitor Sobrinho:**
+<p>[Ontem] - Iniciou a atividade 19.1.
+<p>[Hoje] - Continuará na atividade 19.1.
+<p>[Impedimentos] - Conhecimento limitado na linguagem PHP e no Framework utilizado.
+
+
+
+### **Anexo:** 
+<p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+<p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
+<p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
