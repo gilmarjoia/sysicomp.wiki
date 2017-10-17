@@ -184,3 +184,4 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time,.
 <p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
 <p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
 <p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+[Link para o Caso de Teste](https://drive.google.com/file/d/0B-Utmod0xzG3bENuVXl4TFNhcmM/view?usp=sharing)
