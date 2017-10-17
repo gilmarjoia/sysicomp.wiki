@@ -129,3 +129,58 @@ _Obs.: Os novos casos de testes serão anexados na segunda-feira, pois o mesmo e
 <p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
 <p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
 <p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+--------------------------------------------------------------------------------------------------
+
+## **Daily Meeting - 16-10-2017**
+
+**Meta:** Foi realizada a Daily Meeting 03
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da _Sprint_.
+
+### **Participantes e responsabilidades** 
+**Scrum Master:** Liliane Castro. <p> 
+**Desenvolvedores:** Gilmar Jóia, José Valente, Maurício Reis, Sandro Bessa, Vitor Sobrinho. <p> 
+**Tester:** Eduardo Nascimento.<p> 
+
+### **Alterações no planejamento inicial**
+A _Daily_ foi realizada no grupo do WhatsApp com o Time,.
+
+**Observações gerais:** 
+
+**Eduardo Nascimento:**
+<p>[Ontem] - 
+<p>[Hoje] - Trabalhando na execução dos testes das Issues já resolvidas pelos desenvolvedores.
+<p>[Impedimentos] - Nenhum.
+
+**Gilmar Jóia:**
+<p>[Ontem] - Finalização das atividades 21.1 e 21.2.
+<p>[Hoje] - Desenvolvimento das atividades 24.1 e 24.2.
+<p>[Impedimentos] - Estava sem o notebook.
+
+**José Valente:**
+<p>[Ontem] - Trabalhando na atividade 25.2.
+<p>[Hoje] - Continua na atividade 25.2.
+<p>[Impedimentos] - Nenhum.
+
+**Maurício Reis:**
+<p>[Ontem] - Trabalhando na atividade 20.1.
+<p>[Hoje] - Desenvolvimento das atividades 20.1 e 20.2.
+<p>[Impedimentos] - Problema com o upload do arquivo sql no phpmyadmin.
+
+**Sandro Bessa:**
+<p>[Ontem] - Trabalhando na atividade 22.8.
+<p>[Hoje] - Finalizou a atividade 22.8.
+<p>[Impedimentos] - Nenhum.
+
+**Vitor Sobrinho:**
+<p>[Ontem] - Finalizou a atividade 19.1.
+<p>[Hoje] - Na atividade 19.2.
+<p>[Impedimentos] - Conhecimento limitado na linguagem PHP e no Framework utilizado.
+
+
+
+### **Anexo:** 
+<p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+<p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
+<p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
