@@ -149,8 +149,8 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time,.
 **Observações gerais:** 
 
 **Eduardo Nascimento:**
-<p>[Ontem] - 
-<p>[Hoje] - Trabalhando na execução dos testes das Issues já resolvidas pelos desenvolvedores.
+<p>[Ontem] - Testou as Issues fechadas.
+<p>[Hoje] - Reportou o resultado dos testes.
 <p>[Impedimentos] - Nenhum.
 
 **Gilmar Jóia:**
