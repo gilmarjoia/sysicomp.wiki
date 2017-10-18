@@ -188,7 +188,7 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time,.
 
 --------------------------------------------------------------------------------------------------
 
-## **Daily Meeting - 16-10-2017**
+## **Daily Meeting - 17-10-2017**
 
 **Meta:** Foi realizada a Daily Meeting 03
 
