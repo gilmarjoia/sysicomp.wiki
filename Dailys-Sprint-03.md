@@ -185,3 +185,58 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time,.
 <p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
 <p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
 [Link para o Caso de Teste](https://drive.google.com/file/d/0B-Utmod0xzG3bENuVXl4TFNhcmM/view?usp=sharing)
+
+--------------------------------------------------------------------------------------------------
+
+## **Daily Meeting - 16-10-2017**
+
+**Meta:** Foi realizada a Daily Meeting 03
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da _Sprint_.
+
+### **Participantes e responsabilidades** 
+**Scrum Master:** Liliane Castro. <p> 
+**Desenvolvedores:** Gilmar Jóia, José Valente, Maurício Reis, Sandro Bessa, Vitor Sobrinho. <p> 
+**Tester:** Eduardo Nascimento.<p> 
+
+### **Alterações no planejamento inicial**
+A _Daily_ foi realizada no grupo do WhatsApp com o Time.
+
+**Observações gerais:** 
+
+**Eduardo Nascimento:**
+<p>[Ontem] - Fez o relatório de testes.
+<p>[Hoje] - Testando as funcionalidades entregues hoje.
+<p>[Impedimentos] - Nenhum.
+
+**Gilmar Jóia:**
+<p>[Ontem] - Desenvolvimento das atividades 24.1 e 24.2.
+<p>[Hoje] - Realizando a atividade 22.7 e resolver as Issues abertas.
+<p>[Impedimentos] - Nenhum.
+
+**José Valente:**
+<p>[Ontem] - Finalizou a atividade 25.
+<p>[Hoje] - Trabalhando na atividade 26.
+<p>[Impedimentos] - Nenhum.
+
+**Maurício Reis:**
+<p>[Ontem] - Upload do arquivo SQL.
+<p>[Hoje] - Desenvolvimento das atividades 20.1 e 20.2.
+<p>[Impedimentos] - Mudança de versão do phpmyadmin.
+
+**Sandro Bessa:**
+<p>[Ontem] - Finalizou a atividade 22.8.
+<p>[Hoje] - Nada.
+<p>[Impedimentos] - Está doente, ficará ausente pelos próximos dias na Sprint, delegarei as atividades relacionadas a ele para outros integrantes do time.
+
+**Vitor Sobrinho:**
+<p>[Ontem] - Na atividade 19.2 e estudando o Framework Yii2.
+<p>[Hoje] - Desenvolvendo o pdf em HTML para a atividade 19.2.
+<p>[Impedimentos] - Conhecimento limitado na linguagem PHP e no Framework utilizado.
+
+
+
+### **Anexo:** 
+<p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+<p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
+<p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
