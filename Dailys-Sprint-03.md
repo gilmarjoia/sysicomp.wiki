@@ -190,7 +190,7 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time,.
 
 ## **Daily Meeting - 17-10-2017**
 
-**Meta:** Foi realizada a Daily Meeting 03
+**Meta:** Foi realizada a Daily Meeting 04
 
 **Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da _Sprint_.
 
@@ -234,6 +234,60 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time.
 <p>[Hoje] - Desenvolvendo o pdf em HTML para a atividade 19.2.
 <p>[Impedimentos] - Conhecimento limitado na linguagem PHP e no Framework utilizado.
 
+
+
+### **Anexo:** 
+<p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+<p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
+<p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+--------------------------------------------------------------------------------------------------
+
+## **Daily Meeting - 18-10-2017**
+
+**Meta:** Foi realizada a Daily Meeting 05
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da _Sprint_.
+
+### **Participantes e responsabilidades** 
+**Scrum Master:** Liliane Castro. <p> 
+**Desenvolvedores:** Gilmar Jóia, José Valente, Maurício Reis, Sandro Bessa, Vitor Sobrinho. <p> 
+**Tester:** Eduardo Nascimento.<p> 
+
+### **Alterações no planejamento inicial**
+A _Daily_ foi realizada no grupo do WhatsApp com o Time.
+
+**Observações gerais:** 
+
+**Eduardo Nascimento:**
+<p>[Ontem] - Reportou os resultados dos testes na Issue.
+<p>[Hoje] -  Executando os testes das histórias 24, 25, 26 e 27.
+<p>[Impedimentos] - Nenhum.
+
+**Gilmar Jóia:**
+<p>[Ontem] - Iniciou a atividade 22.1.
+<p>[Hoje] - Continuará nessa atividade.
+<p>[Impedimentos] - Nenhum.
+
+**José Valente:**
+<p>[Ontem] - Finalizou a atividade 25.2 e as estórias 26, 27 e 28.
+<p>[Hoje] - Iniciou a tarefa 29.1.
+<p>[Impedimentos] - Nenhum.
+
+**Maurício Reis:**
+<p>[Ontem] - Troca da plataforma de desenvolvimento WEB.
+<p>[Hoje] - Estudando o Framework e os códigos.
+<p>[Impedimentos] - Nenhum.
+
+**Sandro Bessa:**
+<p>[Ontem] - Nada.
+<p>[Hoje] - Nada.
+<p>[Impedimentos] - Está doente, ficará ausente pelos próximos dias na Sprint, as atividades relacionadas a ele foram delegadas para os outros integrantes do time.
+
+**Vitor Sobrinho:**
+<p>[Ontem] - Preparou o código com a função pra gerar o PDF, fez o botão na View chamar esta função e comitou no GitHub com um PDF Placeholder.
+<p>[Hoje] - Preparando o código HTML pra mostrar o PDF com tudo preenchido.
+<p>[Impedimentos] - Nenhum.
 
 
 ### **Anexo:** 
