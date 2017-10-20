@@ -294,3 +294,57 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time.
 <p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
 <p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
 <p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+--------------------------------------------------------------------------------------------------
+
+## **Daily Meeting - 19-10-2017**
+
+**Meta:** Foi realizada a Daily Meeting 06
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da _Sprint_.
+
+### **Participantes e responsabilidades** 
+**Scrum Master:** Liliane Castro. <p> 
+**Desenvolvedores:** Gilmar Jóia, José Valente, Maurício Reis, Sandro Bessa, Vitor Sobrinho. <p> 
+**Tester:** Eduardo Nascimento.<p> 
+
+### **Alterações no planejamento inicial**
+A _Daily_ foi realizada no grupo do WhatsApp com o Time.
+
+**Observações gerais:** 
+
+**Eduardo Nascimento:**
+<p>[Ontem] - Executou os testes das histórias 24, 25, 26 e 27.
+<p>[Hoje] -  Executou os testes referente a férias e ajustes no servidor.
+<p>[Impedimentos] - Nenhum.
+
+**Gilmar Jóia:**
+<p>[Ontem] - Continuou a atividade 22.1.
+<p>[Hoje] -  Finalizou a atividade 22.1 e pegou as atividade 22.2, 22.4 e 22.5.
+<p>[Impedimentos] - Nenhum.
+
+**José Valente:**
+<p>[Ontem] - Iniciou a atividade 29.2.
+<p>[Hoje] - Continua nesta atividade, havia uma dúvida de Regra de Negócios, então o time conversou sobre a melhor maneira de resolver e dado este acontecimento a atividade pode ser prosseguida.
+<p>[Impedimentos] - Nenhum.
+
+**Maurício Reis:**
+<p>[Ontem] - Normalizou o ambiente de trabalho.
+<p>[Hoje] - Criação da atividade 20.1 e layout da atividade 20.2.
+<p>[Impedimentos] - O animal de estimação dele se machucou, como ele mora sozinho e o animal teve cortes graves e precisa estar em observação o mesmo está tentando conciliar o projeto e a saúde do seu animal.
+
+**Sandro Bessa:**
+<p>[Ontem] - Nada.
+<p>[Hoje] - Nada.
+<p>[Impedimentos] - Está doente, ficará ausente pelos próximos dias na Sprint, as atividades relacionadas a ele foram delegadas para os outros integrantes do time.
+
+**Vitor Sobrinho:**
+<p>[Ontem] - Concluindo a estória 19.2.
+<p>[Hoje] - Concluindo a estória 19.3.
+<p>[Impedimentos] - Nenhum.
+
+
+### **Anexo:** 
+<p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+<p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
+<p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
