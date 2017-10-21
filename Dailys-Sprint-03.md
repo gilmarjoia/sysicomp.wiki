@@ -374,7 +374,7 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time, a partir dessa daily te
 
 **Gilmar Jóia:**
 <p>[Ontem] - Finalizou a atividade 22.1.
-<p>[Hoje] -  .
+<p>[Hoje] -  Trabalhar nas Issues abertas.
 <p>[Impedimentos] - Nenhum.
 
 **José Valente:**
