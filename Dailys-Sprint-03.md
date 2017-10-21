@@ -363,7 +363,7 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time.
 **Tester:** Eduardo Nascimento.<p> 
 
 ### **Alterações no planejamento inicial**
-A _Daily_ foi realizada no grupo do WhatsApp com o Time, a partir dessa daily teremos a presença de um novo membro, Nikolas Rocha que será desenvolvedor no decorrer dessa __Sprint__.
+A _Daily_ foi realizada no grupo do WhatsApp com o Time, a partir dessa daily teremos a presença de um novo membro, Nikolas Rocha que será desenvolvedor no decorrer dessa _Sprint_.
 
 **Observações gerais:** 
 
