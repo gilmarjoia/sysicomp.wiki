@@ -348,3 +348,63 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time.
 <p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
 <p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
 <p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+--------------------------------------------------------------------------------------------------
+
+## **Daily Meeting - 20-10-2017**
+
+**Meta:** Foi realizada a Daily Meeting 07
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da _Sprint_.
+
+### **Participantes e responsabilidades** 
+**Scrum Master:** Liliane Castro. <p> 
+**Desenvolvedores:** Gilmar Jóia, José Valente, Maurício Reis, Nikolas Rocha, Sandro Bessa, Vitor Sobrinho. <p> 
+**Tester:** Eduardo Nascimento.<p> 
+
+### **Alterações no planejamento inicial**
+A _Daily_ foi realizada no grupo do WhatsApp com o Time, a partir dessa daily teremos a presença de um novo membro, Nikolas Rocha que será desenvolvedor no decorrer dessa __Sprint__.
+
+**Observações gerais:** 
+
+**Eduardo Nascimento:**
+<p>[Ontem] - Executou os testes referente a férias e ajustes no servidor .
+<p>[Hoje] -  Instalou e publicou um novo servidor e fez o relatório de testes .
+<p>[Impedimentos] - Nenhum.
+
+**Gilmar Jóia:**
+<p>[Ontem] - Finalizou a atividade 22.1.
+<p>[Hoje] -  .
+<p>[Impedimentos] - Nenhum.
+
+**José Valente:**
+<p>[Ontem] - Continuou na atividade 29.1.
+<p>[Hoje] - Nada.
+<p>[Impedimentos] - Nenhum.
+
+**Maurício Reis:**
+<p>[Ontem] - Concluiu a atividade 20.1.
+<p>[Hoje] - Iniciou a atividade 20.2.
+<p>[Impedimentos] - Nenhum.
+
+**Nikolas Rocha**
+<p>[Ontem] - Foi integrado ao projeto, o Vitor Sobrinho me auxiliou na integração do Nikolas. 
+<p>[Hoje] - Preparando o ambiente de trabalho, lendo a documentação e os códigos.
+<p>[Impedimentos] - Nenhum
+
+**Sandro Bessa:**
+<p>[Ontem] - Nada.
+<p>[Hoje] - Nada.
+<p>[Impedimentos] - Está doente, ficará ausente pelos próximos dias na Sprint, as atividades relacionadas a ele foram delegadas para os outros integrantes do time.
+
+**Vitor Sobrinho:**
+<p>[Ontem] - Concluindo a atividade 19.2.
+<p>[Hoje] - Continua nessa atividade.
+<p>[Impedimentos] - Nenhum.
+
+
+### **Anexo:** 
+<p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+<p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
+<p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+[Link para o Relatório de Testes da Sprint 03](https://drive.google.com/file/d/0B-Utmod0xzG3MUVpTmdHQlZ4U0k/view?usp=sharing)
