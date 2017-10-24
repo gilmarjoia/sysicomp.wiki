@@ -408,3 +408,63 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time, a partir dessa daily te
 <p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
 <p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
 <p>[Link para o Relatório de Testes da Sprint 03](https://drive.google.com/file/d/0B-Utmod0xzG3MUVpTmdHQlZ4U0k/view?usp=sharing)
+
+--------------------------------------------------------------------------------------------------
+
+## **Daily Meeting - 23-10-2017**
+
+**Meta:** Foi realizada a Daily Meeting 08
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da _Sprint_.
+
+### **Participantes e responsabilidades** 
+**Scrum Master:** Liliane Castro. <p> 
+**Desenvolvedores:** Gilmar Jóia, José Valente, Maurício Reis, Nikolas Rocha, Sandro Bessa, Vitor Sobrinho. <p> 
+**Tester:** Eduardo Nascimento.<p> 
+
+### **Alterações no planejamento inicial**
+A _Daily_ foi realizada no grupo do WhatsApp com o Time.
+
+**Observações gerais:** 
+
+**Eduardo Nascimento:**
+<p>[Ontem] - Instalou e publicou um novo servidor e fez o relatório de testes.
+<p>[Hoje] -  Nada.
+<p>[Impedimentos] - Nenhum.
+
+**Gilmar Jóia:**
+<p>[Ontem] - Finalizou a atividade 22.1.
+<p>[Hoje] -  Trabalhar nas Issues abertas.
+<p>[Impedimentos] - Nenhum.
+
+**José Valente:**
+<p>[Ontem] - Continuou na atividade 29.1.
+<p>[Hoje] - Nada.
+<p>[Impedimentos] - Nenhum.
+
+**Maurício Reis:**
+<p>[Ontem] - Começou a adaptar o código do relatório, atividade 20.2.
+<p>[Hoje] - Concluindo a atividade 20.2.
+<p>[Impedimentos] - Nenhum.
+
+**Nikolas Rocha**
+<p>[Ontem] - Foi integrado ao projeto, o Vitor Sobrinho me auxiliou na integração do Nikolas. 
+<p>[Hoje] - Preparando o ambiente de trabalho, lendo a documentação e os códigos.
+<p>[Impedimentos] - Nenhum
+
+**Sandro Bessa:**
+<p>[Ontem] - Nada.
+<p>[Hoje] - Nada.
+<p>[Impedimentos] - Está doente, ficará ausente pelos próximos dias na Sprint, as atividades relacionadas a ele foram delegadas para os outros integrantes do time.
+
+**Vitor Sobrinho:**
+<p>[Ontem] - Nada.
+<p>[Hoje] - Reinstalando o sistema no pc.
+<p>[Impedimentos] - Houve uma queda de energia e o HD ficou com bad sector e acabou perdendo o mesmo.
+
+
+### **Anexo:** 
+<p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+<p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
+<p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+<p>[Link para o Relatório de Testes da Sprint 03](https://drive.google.com/file/d/0B-Utmod0xzG3MUVpTmdHQlZ4U0k/view?usp=sharing)
