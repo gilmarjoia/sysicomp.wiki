@@ -448,9 +448,9 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time.
 <p>[Impedimentos] - Nenhum.
 
 **Nikolas Rocha**
-<p>[Ontem] - Não respondeu a daily. 
-<p>[Hoje] - Não respondeu a daily.
-<p>[Impedimentos] - Não respondeu a daily.
+<p>[Ontem] - Trabalhando em duas Issues. 
+<p>[Hoje] - Nada.
+<p>[Impedimentos] - Passa o dia fora e só tem tempo a noite quando chega da faculdade.
 
 **Sandro Bessa:**
 <p>[Ontem] - Nada.
