@@ -433,13 +433,13 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time.
 <p>[Impedimentos] - Nenhum.
 
 **Gilmar Jóia:**
-<p>[Ontem] - Finalizou a atividade 22.1.
-<p>[Hoje] -  Trabalhar nas Issues abertas.
-<p>[Impedimentos] - Nenhum.
+<p>[Ontem] - Correção de Issue.
+<p>[Hoje] -  Nada.
+<p>[Impedimentos] - Não estava com o PC.
 
 **José Valente:**
 <p>[Ontem] - Continuou na atividade 29.1.
-<p>[Hoje] - Nada.
+<p>[Hoje] - Nada por conta da indefinição do modo como realizar um requisito, foram dadas várias idéias e descartadas, pois não se encaixavam em um modo que pudesse satisfazer as necessidades da atividade.
 <p>[Impedimentos] - Nenhum.
 
 **Maurício Reis:**
@@ -448,9 +448,9 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time.
 <p>[Impedimentos] - Nenhum.
 
 **Nikolas Rocha**
-<p>[Ontem] - Foi integrado ao projeto, o Vitor Sobrinho me auxiliou na integração do Nikolas. 
-<p>[Hoje] - Preparando o ambiente de trabalho, lendo a documentação e os códigos.
-<p>[Impedimentos] - Nenhum
+<p>[Ontem] - Não respondeu a daily. 
+<p>[Hoje] - Não respondeu a daily.
+<p>[Impedimentos] - Não respondeu a daily.
 
 **Sandro Bessa:**
 <p>[Ontem] - Nada.
