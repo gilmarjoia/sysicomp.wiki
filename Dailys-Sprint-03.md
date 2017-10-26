@@ -507,9 +507,9 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time. Como houveram melhorias
 <p>[Impedimentos] - Falta de disponibilidade de local na UFAM, pois foi uma tarefa presencial para ele e o José.
 
 **Nikolas Rocha**
-<p>[Ontem] - . 
-<p>[Hoje] - .
-<p>[Impedimentos] - Passa o dia fora e só tem tempo a noite quando chega da faculdade.
+<p>[Ontem] - Nada. 
+<p>[Hoje] - Nada.
+<p>[Impedimentos] - Passa o dia fora e só tem tempo a noite quando chega da faculdade, e ficou sem conexão com a Internet.
 
 **Sandro Bessa:**
 <p>[Ontem] - Nada.
