@@ -468,6 +468,7 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time.
 <p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
 <p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
 <p>[Link para o Relatório de Testes da Sprint 03](https://drive.google.com/file/d/0B-Utmod0xzG3MUVpTmdHQlZ4U0k/view?usp=sharing)
+
 --------------------------------------------------------------------------------------------------
 
 ## **Daily Meeting - 25-10-2017**
