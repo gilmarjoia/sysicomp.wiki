@@ -482,7 +482,7 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time.
 **Tester:** Eduardo Nascimento.<p> 
 
 ### **Alterações no planejamento inicial**
-A _Daily_ foi realizada no grupo do WhatsApp com o Time. Como houveram melhorias para a funcionalidade relativas as estórias 19 e 20, a atividade 19.3 (do Vitor) e 20.3 (do Maurício) não serão mais realizadas.
+A _Daily_ foi realizada no grupo do WhatsApp com o Time. Como houveram melhorias para a funcionalidade relativas as estórias 19 e 20, a atividade 19.3 (do Vitor) e 20.3 (do Maurício) não serão mais realizadas. Foram adicionadas novas tarefas com a retirada das citadas anteriormente, as novas atividades são as: 22.9, 22.10 e 29.3, que são formas de melhorias para a parte de emitir o relatório de frequências, sem a necessidade de edição de algum campo por parte do usuário, apenas consultando todos os dados do banco de dados.
 
 **Observações gerais:** 
 
