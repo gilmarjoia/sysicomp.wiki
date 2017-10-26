@@ -468,3 +468,62 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time.
 <p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
 <p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
 <p>[Link para o Relatório de Testes da Sprint 03](https://drive.google.com/file/d/0B-Utmod0xzG3MUVpTmdHQlZ4U0k/view?usp=sharing)
+--------------------------------------------------------------------------------------------------
+
+## **Daily Meeting - 25-10-2017**
+
+**Meta:** Foi realizada a Daily Meeting 09
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da _Sprint_.
+
+### **Participantes e responsabilidades** 
+**Scrum Master:** Liliane Castro. <p> 
+**Desenvolvedores:** Gilmar Jóia, José Valente, Maurício Reis, Nikolas Rocha, Sandro Bessa, Vitor Sobrinho. <p> 
+**Tester:** Eduardo Nascimento.<p> 
+
+### **Alterações no planejamento inicial**
+A _Daily_ foi realizada no grupo do WhatsApp com o Time. Como houveram melhorias para a funcionalidade relativas as estórias 19 e 20, a atividade 19.3 (do Vitor) e 20.3 (do Maurício) não serão mais realizadas.
+
+**Observações gerais:** 
+
+**Eduardo Nascimento:**
+<p>[Ontem] - Não realizou nenhuma atividade.
+<p>[Hoje] -  Não realizou nenhuma atividade.
+<p>[Impedimentos] - Sem entregas para testar.
+
+**Gilmar Jóia:**
+<p>[Ontem] - Iniciou as atividades 22.4 e 22.5.
+<p>[Hoje] -  Finalização das atividades.
+<p>[Impedimentos] - Nenhum.
+
+**José Valente:**
+<p>[Ontem] - Realizando a atividade 29.1. 
+<p>[Hoje] - Concluiu as atividades 29.1 / 22.10 / 29.3 e trabalhando na 22.9.
+<p>[Impedimentos] - Sem local pra trabalhar no IComp. Ele estava auxiliando o Maurício como descrito nos impedimentos do Maurício.
+
+**Maurício Reis:**
+<p>[Ontem] - Finalizou o layout do relatório.
+<p>[Hoje] - O banco de dados foi atualizado, inserindo novos campos para validação, ele e o José Valente ficaram na UFAM resolvendo isso, pois afeta atividades relacionadas a ambos. 
+<p>[Impedimentos] - Falta de disponibilidade de local na UFAM, pois foi uma tarefa presencial para ele e o José.
+
+**Nikolas Rocha**
+<p>[Ontem] - . 
+<p>[Hoje] - .
+<p>[Impedimentos] - Passa o dia fora e só tem tempo a noite quando chega da faculdade.
+
+**Sandro Bessa:**
+<p>[Ontem] - Nada.
+<p>[Hoje] - Nada.
+<p>[Impedimentos] - Está doente, ficará ausente pelos próximos dias na Sprint, as atividades relacionadas a ele foram delegadas para os outros integrantes do time. Ainda que esteja doente, ele está auxiliando o time, tirando dúvidas e apresentando alternativas de como melhorar as funcionalidades, mantendo contato todos os dias.
+
+**Vitor Sobrinho:**
+<p>[Ontem] - Terminando de arrumar o PC.
+<p>[Hoje] - Finalizou a estória 19. 
+<p>[Impedimentos] - Nenhum.
+
+
+### **Anexo:** 
+<p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+<p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
+<p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+<p>[Link para o Relatório de Testes da Sprint 03](https://drive.google.com/file/d/0B-Utmod0xzG3MUVpTmdHQlZ4U0k/view?usp=sharing)
