@@ -573,9 +573,9 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time.
 <p>[Impedimentos] -
 
 **Sandro Bessa:**
-<p>[Ontem] - Nada.
-<p>[Hoje] - Nada.
-<p>[Impedimentos] - Como ele estava doente, as atividades deles foram delegadas para outros integrantes do time que já finalizaram, agora estamos em uma fase de corrigir Issues e finalizar 3 estórias, cada uma alocada a um integrante diferente. Tendo em vista que ainda não está em condições favoráveis para colaborar, ele continuará auxiliando o time ao que tange sugerir soluções e alterações para a resolução das Issues.
+<p>[Ontem] - Auxiliando o time.
+<p>[Hoje] - Auxiliando o time.
+<p>[Impedimentos] - Se recuperando de doença, ele continua auxiliando o time ao que tange sugerir soluções e alterações para a resolução das Issues e estórias pendentes.
 
 **Vitor Sobrinho:**
 <p>[Ontem] - Nada.
