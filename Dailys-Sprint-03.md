@@ -568,9 +568,9 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time.
 <p>[Impedimentos] - Falta de tempo hoje em virtude de trabalho extra.
 
 **Nikolas Rocha**
-<p>[Ontem] - 
-<p>[Hoje] -
-<p>[Impedimentos] -
+<p>[Ontem] - Nada.
+<p>[Hoje] - Nada.
+<p>[Impedimentos] - Motivo pessoal.
 
 **Sandro Bessa:**
 <p>[Ontem] - Auxiliando o time.
