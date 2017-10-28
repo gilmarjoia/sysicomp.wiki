@@ -588,3 +588,63 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time.
 <p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
 <p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
 <p>[Link para o Relatório de Testes da Sprint 03](https://drive.google.com/file/d/0B-Utmod0xzG3MUVpTmdHQlZ4U0k/view?usp=sharing)
+
+--------------------------------------------------------------------------------------------------
+
+## **Daily Meeting - 27-10-2017**
+
+**Meta:** Foi realizada a Daily Meeting 11
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da _Sprint_.
+
+### **Participantes e responsabilidades** 
+**Scrum Master:** Liliane Castro. <p> 
+**Desenvolvedores:** Gilmar Jóia, José Valente, Maurício Reis, Nikolas Rocha, Sandro Bessa, Vitor Sobrinho. <p> 
+**Tester:** Eduardo Nascimento.<p> 
+
+### **Alterações no planejamento inicial**
+A _Daily_ foi realizada no grupo do WhatsApp com o Time. Estamos finalizando a daily.
+
+**Observações gerais:** 
+
+**Eduardo Nascimento:**
+<p>[Ontem] - Não realizou nenhuma atividade.
+<p>[Hoje] -  Realizou a bateria de teste na aplicação, fez o relatório de teste, abriu e fechou algumas Issues.
+<p>[Impedimentos] - Nenhum. 
+
+**Gilmar Jóia:**
+<p>[Ontem] - Correção dos Issues #29, #32, #34 e #35.
+<p>[Hoje] -  Correção de Issues e trabalhando na atividade 23.1.
+<p>[Impedimentos] - Nenhum.
+
+**José Valente:**
+<p>[Ontem] - Auxiliando Maurício. 
+<p>[Hoje] - Colocou o filtro de mês na tela de detalhar  frequência.
+<p>[Impedimentos] - Nenhum.
+
+**Maurício Reis:**
+<p>[Ontem] - Concluindo as atividades 20.2 e 20.4.
+<p>[Hoje] - Concluiu as atividades 20.2 e 20.4. 
+<p>[Impedimentos] - Falta de tempo em virtude de trabalho extra.
+
+**Nikolas Rocha**
+<p>[Ontem] - 
+<p>[Hoje] - 
+<p>[Impedimentos] -
+
+**Sandro Bessa:**
+<p>[Ontem] - Auxiliando o time.
+<p>[Hoje] - Nada.
+<p>[Impedimentos] - Se recuperando de doença.
+
+**Vitor Sobrinho:**
+<p>[Ontem] - Nada.
+<p>[Hoje] - Tentar corrigir alguma Issue para ajudar na entrega do projeto. 
+<p>[Impedimentos] - Gripe e febre.
+
+
+### **Anexo:** 
+<p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+<p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
+<p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+<p>[Link para o Relatório de Testes da Sprint 03](https://drive.google.com/file/d/0B-Utmod0xzG3MUVpTmdHQlZ4U0k/view?usp=sharing)
