@@ -39,9 +39,9 @@
 **Effort Sprint - 37 pontos**<br>
 
 **Quantidade de Issues**<br>
-<p>Abertas: 19
-<p>Corrigidas: 14
-<p>Não corrigidas: 5
+Abertas: 19<br>
+Corrigidas: 14<br>
+Não corrigidas: 5<br>
 
 **Issues listadas**<br>
 
