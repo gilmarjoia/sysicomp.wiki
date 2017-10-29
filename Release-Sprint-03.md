@@ -14,7 +14,8 @@
 
 **Alterações no planejamento inicial:** 
 <p>Tivemos problemas com a versão do PHP no servidor Curupira, não foi possível modificar a versão então mudamos o servidor para um particular. 
-<p>Foram removidas 4 atividades (19.3, 20.3, 20.4 e 22.2), que eram relacionadas a implementação de determinada funcionalidade, apresentando em seguida atividades que melhorariam a forma de interação com o usuário final, algo que as atividades retiradas não apresentavam. Foram adicionadas as funcionalidades (20.5, 22.9, 22.10 e 29.3).
+<p>Foram removidas 4 atividades (19.3, 20.3, 20.4 e 22.2), que eram relacionadas a implementação de determinada funcionalidade, adicionando em seguida atividades que melhorariam a forma de interação com o usuário final (20.5, 22.9, 22.10 e 29.3), algo que as atividades retiradas não apresentavam.
+<p>A quantidades de Issues abertas ao longo da Sprint foram 19, das quais 14 foram corrigidas, como será detalhado no final.
 
 **Observações gerais:**<br>
 **Impedimentos:**<br>
@@ -23,28 +24,42 @@
 
 **Estórias entregues:**<br>
 
-**19-Secretaria deseja emitir relatórios de férias - [Peso 5]**<br>
-**20-Secretaria deseja emitir relatórios de frequências - [Peso 5]**<br>
-**21-Secretária/TAD/Professor deseja ser avisada do afastamento que conflite com o periodo de férias cadastrado para um 
-servidor de modo a manter a consistência do cadastro das férias oficiais e usufruto - [Peso 2]**<br>
-**22-Secretaria deseja que seja feito um Refactory no módulo Registrar frequências- [Peso 5]**<br>
-**23-Secretaria deseja que seja feito um Refactory no módulo Registrar Férias- [Peso 2]**<br>
-**24-Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de minhas férias de maneira mais simples - [Peso 3]**<br>
-**25-Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de Detalhe férias de maneira mais simples- [Peso 3]**<br>
-**26-Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de minhas frequências de maneira mais simples- [Peso 3]**<br>
-**27Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de Detalhar frequências de maneira mais simples- [Peso 3]**<br>
-**28-Secretaria deseja que seja feito um Refactory no módulo Lista Geral de Férias- [Peso 3]**<br>
-**29-Secretaria deseja que seja feito um Refactory no módulo Ocorrências- [Peso 3]**<br>
+19-Secretaria deseja emitir relatórios de férias - [Peso 5]<br>
+20-Secretaria deseja emitir relatórios de frequências - [Peso 5]<br>
+21-Secretária/TAD/Professor deseja ser avisada do afastamento que conflite com o periodo de férias cadastrado para um servidor de modo a manter a consistência do cadastro das férias oficiais e usufruto - [Peso 2]<br>
+22-Secretaria deseja que seja feito um Refactory no módulo Registrar frequências- [Peso 5]<br>
+23-Secretaria deseja que seja feito um Refactory no módulo Registrar Férias- [Peso 2]<br>
+24-Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de minhas férias de maneira mais simples - [Peso 3]<br>
+25-Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de Detalhe férias de maneira mais simples- [Peso 3]<br>
+26-Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de minhas frequências de maneira mais simples- [Peso 3]<br>
+27-Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de Detalhar frequências de maneira mais simples- [Peso 3]<br>
+28-Secretaria deseja que seja feito um Refactory no módulo Lista Geral de Férias- [Peso 3]<br>
+29-Secretaria deseja que seja feito um Refactory no módulo Ocorrências- [Peso 3]<br>
 
 **Effort Sprint - 37 pontos**<br>
 
-**Issues que ficaram em aberto**<br>
+**Quantidade de Issues**<br>
+Abertas: 19
+Corrigidas: 14
+Não corrigidas: 5
 
-**Possível solicitar férias diferentes em períodos iguais**<br>
-#5 opened 17 days ago by pneduardo1989<br>
+**Issues listadas**<br>
 
 **Registrar vários períodos de férias oficiais**<br>
-#2 opened 18 days ago by pneduardo1989<br> 
+#2 opened on 21 Sep by pneduardo1989 <br>
+
+**É possível realizar o cadastro de uma falta que conflite com o período de férias(oficiais/usufruto) cadastrado para um servidor**<br>
+#21 opened 19 days ago by sandrobessa <br> 
+
+**Editar frequência com dados anteriores cadastrados**<br>
+#32 opened 9 days ago by pneduardo1989  <br>
+
+**Cadastro de férias, solicitar benefícios na segunda solicitação em diante**<br>
+#43 opened 3 hours ago by pneduardo1989  <br> 
+
+**Editar férias, alterar benefícios de férias oficiais**<br>
+#44 opened 11 minutes ago by pneduardo1989  <br>
+
 
 **Link aplicação:** http://200.141.166.114:2017/backend/web/<br>
 **User para Login[CPF]:** 878.832.797-34<br>
