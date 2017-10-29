@@ -10,7 +10,7 @@
 
 <p>Scrum Master: Liliane Castro.
 <p>Desenvolvedores: Gilmar Jóia, José Valente, Maurício Reis, Nikolas Rocha, Sandro Bessa, Vitor Sobrinho.
-<p>Tester: Eduardo Nascimento
+<p>Tester: Eduardo Nascimento.
 
 **Alterações no planejamento inicial:** 
 <p>Tivemos problemas com a versão do PHP no servidor Curupira, não foi possível modificar a versão então mudamos o servidor para um particular. 
