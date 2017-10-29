@@ -667,8 +667,7 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time. Estamos finalizando a d
 
 **Observações gerais:** 
 
-<p>Como tivemos a entrada de um novo integrante que cuidaria das Issues, então os integrantes do time focaram apenas em suas atividades, por ele não ter corrigido estamos trabalhando para fechar as 12 Issues abertas, com o time de desenvolvimento. As atividades foram concluídas e realizados os testes, 7 novas Issues foram abertas e 2 reabertas. 
-O time se esforçou bastante nesta Sprint, mas a medida que um comitava o código, aparecia um erro em outra parte da funcionalidade, esse é um problema que estamos enfrentando desde o início do projeto. Estamos nos esforçando para entregar o sistema com o mínimo de erros e esperamos conseguir, pois tivemos poucas entregas com sucesso. 
+<p>Como tivemos a entrada de um novo integrante que cuidaria das Issues, então permiti que os integrantes do time focassem apenas em suas atividades. Com a perda deste membro e por eu não ter estimado casos de situações adversas como essa, estamos trabalhando para fechar as 12 Issues abertas, com alguns do time de desenvolvimento. As atividades foram concluídas e realizados os testes, 7 novas Issues foram abertas e 2 reabertas. O time se esforçou bastante nesta Sprint, mas a medida que um comitava o código, aparecia um erro em outra parte da funcionalidade, esse é um problema que estamos enfrentando desde o início do projeto. Estamos nos esforçando para entregar o sistema com o mínimo de erros e esperamos conseguir, pois tivemos poucas entregas com sucesso, mas pode ser que amanhã apareçam novas Issues com a correção das abertas ocasionando a não entrega da release. 
 <p>
 
 **Eduardo Nascimento:**
