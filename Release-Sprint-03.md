@@ -18,7 +18,7 @@
 
 **Observações gerais:**<br>
 **Impedimentos:**<br>
-<p>Houve a entrada de três novos membros nesta Sprint, Maurício Reis, Vitor Sobrinho e Nikolas Rocha, sendo que o Nikolas entrou quase no final desta Sprint, deleguei atividades a ele e o mesmo não pode realizar por motivos pessoais o que afetou nosso cronograma. O José Valente e o Gilmar Jóia tiraram tempo de suas atividades para ajudar os novos membros a iniciar suas funcionalidades, pela falta de conhecimento deles com o Framework utilizado.
+<p>Entraram três novos membros nesta Sprint, Maurício Reis, Vitor Sobrinho e Nikolas Rocha, sendo que o Nikolas entrou quase no final desta Sprint, deleguei atividades a ele e o mesmo não pode realizar por motivos pessoais o que afetou nosso cronograma. O José Valente e o Gilmar Jóia tiraram tempo de suas atividades para ajudar os novos membros a iniciar suas funcionalidades, pela falta de conhecimento deles com o Framework utilizado.
 <p>Nosso desenvolvedor Sandro Bessa ficou doente, impossibilitado de participar da Sprint desde o dia 20 e está se recuperando em casa, cumpriu suas atividades e deu apoio ao time em seu descanso entrando em contato com os desenvolvedores para apresentar idéias de como resolver determinadas Issues ou melhoria em funcionalidades. As atividades relacionadas a ele foram delegadas para o Gilmar e o José. O atestado será devidamente apresentado.
 
 **Estórias entregues:**<br>
