@@ -20,21 +20,21 @@
 **Observações gerais:**<br>
 **Impedimentos:**<br>
 <p>Entraram três novos membros nesta Sprint, Maurício Reis, Vitor Sobrinho e Nikolas Rocha, sendo que o Nikolas entrou quase no final desta Sprint, deleguei atividades a ele e o mesmo não pode realizar por motivos pessoais o que afetou nosso cronograma. O José Valente e o Gilmar Jóia tiraram tempo de suas atividades para ajudar os novos membros a iniciar suas funcionalidades, pela falta de conhecimento deles com o Framework utilizado.
-<p>Nosso desenvolvedor Sandro Bessa ficou doente, impossibilitado de participar da Sprint desde o dia 20 e está se recuperando em casa, cumpriu suas atividades e deu apoio ao time em seu descanso entrando em contato com os desenvolvedores para apresentar idéias de como resolver determinadas Issues ou melhoria em funcionalidades. As atividades relacionadas a ele foram delegadas para o Gilmar e o José. O atestado será devidamente apresentado.
+<p>Nosso desenvolvedor Sandro Bessa ficou doente, impossibilitado de participar da Sprint desde o dia 20 e está se recuperando em casa, cumpriu suas atividades e deu apoio ao time em seu descanso, entrando em contato com os desenvolvedores para apresentar idéias de como resolver determinadas Issues ou melhoria em funcionalidades. As atividades relacionadas a ele foram delegadas para o Gilmar e o José. O atestado será devidamente apresentado.
 
 **Estórias entregues:**<br>
 
-19-Secretaria deseja emitir relatórios de férias - [Peso 5]<br>
-20-Secretaria deseja emitir relatórios de frequências - [Peso 5]<br>
-21-Secretária/TAD/Professor deseja ser avisada do afastamento que conflite com o periodo de férias cadastrado para um servidor de modo a manter a consistência do cadastro das férias oficiais e usufruto - [Peso 2]<br>
-22-Secretaria deseja que seja feito um Refactory no módulo Registrar frequências- [Peso 5]<br>
-23-Secretaria deseja que seja feito um Refactory no módulo Registrar Férias- [Peso 2]<br>
-24-Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de minhas férias de maneira mais simples - [Peso 3]<br>
-25-Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de Detalhe férias de maneira mais simples- [Peso 3]<br>
-26-Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de minhas frequências de maneira mais simples- [Peso 3]<br>
-27-Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de Detalhar frequências de maneira mais simples- [Peso 3]<br>
-28-Secretaria deseja que seja feito um Refactory no módulo Lista Geral de Férias- [Peso 3]<br>
-29-Secretaria deseja que seja feito um Refactory no módulo Ocorrências- [Peso 3]<br>
+19 - Secretaria deseja emitir relatórios de férias - [Peso 5]<br>
+20 - Secretaria deseja emitir relatórios de frequências - [Peso 5]<br>
+21 - Secretária/TAD/Professor deseja ser avisada do afastamento que conflite com o periodo de férias cadastrado para um servidor de modo a manter a consistência do cadastro das férias oficiais e usufruto - [Peso 2]<br>
+22 - Secretaria deseja que seja feito um Refactory no módulo Registrar frequências - [Peso 5]<br>
+23 - Secretaria deseja que seja feito um Refactory no módulo Registrar Férias - [Peso 2]<br>
+24 - Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de minhas férias de maneira mais simples - [Peso 3]<br>
+25 - Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de Detalhe férias de maneira mais simples - [Peso 3]<br>
+26 - Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de minhas frequências de maneira mais simples - [Peso 3]<br>
+27 - Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de Detalhar frequências de maneira mais simples - [Peso 3]<br>
+28 - Secretaria deseja que seja feito um Refactory no módulo Lista Geral de Férias - [Peso 3]<br>
+29 - Secretaria deseja que seja feito um Refactory no módulo Ocorrências - [Peso 3]<br>
 
 **Effort Sprint - 37 pontos**<br>
 
@@ -60,7 +60,7 @@ Não corrigidas: 5<br>
 **Editar férias, alterar benefícios de férias oficiais**<br>
 #44 opened 11 minutes ago by pneduardo1989  <br>
 
-**Status da release:** Aprovada pelo Eduardo Nascimento para entrega.<br>
+**Status da release:** Aprovada para entrega. Por: Eduardo Nascimento.<br>
 
 **Link aplicação:** http://200.141.166.114:2017/backend/web/<br>
 **User para Login[CPF]:** 878.832.797-34<br>
