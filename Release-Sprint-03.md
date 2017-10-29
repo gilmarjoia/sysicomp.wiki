@@ -60,6 +60,7 @@ Não corrigidas: 5<br>
 **Editar férias, alterar benefícios de férias oficiais**<br>
 #44 opened 11 minutes ago by pneduardo1989  <br>
 
+**Status da release:** Aprovada pelo Eduardo Nascimento para entrega.<br>
 
 **Link aplicação:** http://200.141.166.114:2017/backend/web/<br>
 **User para Login[CPF]:** 878.832.797-34<br>
