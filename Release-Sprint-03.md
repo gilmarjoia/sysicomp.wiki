@@ -1,0 +1,51 @@
+**-----------------------------------------------------------------------------------------------------------**
+
+**Sprint Review - 29-10-2017**
+
+**Meta:** Foi realizada a Sprint Review do Projeto - Sprint03 
+
+**Estratégia:** Verificamos as entregas realizadas pelo time, Issues gerados, resolvidos e pendentes.
+
+**Participantes e responsabilidades:** 
+
+<p>Scrum Master: Liliane Castro.
+<p>Desenvolvedores: Gilmar Jóia, José Valente, Maurício Reis, Nikolas Rocha, Sandro Bessa, Vitor Sobrinho.
+<p>Tester: Eduardo Nascimento
+
+**Alterações no planejamento inicial:** 
+<p>Tivemos problemas com a versão do PHP no servidor Curupira, não foi possível modificar a versão então mudamos o servidor para um particular. 
+<p>Foram removidas 4 atividades (19.3, 20.3, 20.4 e 22.2), que eram relacionadas a implementação de determinada funcionalidade, apresentando em seguida atividades que melhorariam a forma de interação com o usuário final, algo que as atividades retiradas não apresentavam. Foram adicionadas as funcionalidades (20.5, 22.9, 22.10 e 29.3).
+
+**Observações gerais:**<br>
+**Impedimentos:**<br>
+<p>Houve a entrada de três novos membros nesta Sprint, Maurício Reis, Vitor Sobrinho e Nikolas Rocha, sendo que o Nikolas entrou quase no final desta Sprint, deleguei atividades a ele e o mesmo não pode realizar por motivos pessoais o que afetou nosso cronograma. O José Valente e o Gilmar Jóia tiraram tempo de suas atividades para ajudar os novos membros a iniciar suas funcionalidades, pela falta de conhecimento deles com o Framework utilizado.
+<p>Nosso desenvolvedor Sandro Bessa ficou doente, impossibilitado de participar da Sprint desde o dia 20 e está se recuperando em casa, cumpriu suas atividades e deu apoio ao time em seu descanso entrando em contato com os desenvolvedores para apresentar idéias de como resolver determinadas Issues ou melhoria em funcionalidades. As atividades relacionadas a ele foram delegadas para o Gilmar e o José. O atestado será devidamente apresentado.
+
+**Estórias entregues:**<br>
+
+**19-Secretaria deseja emitir relatórios de férias - [Peso 5]**<br>
+**20-Secretaria deseja emitir relatórios de frequências - [Peso 5]**<br>
+**21-Secretária/TAD/Professor deseja ser avisada do afastamento que conflite com o periodo de férias cadastrado para um 
+servidor de modo a manter a consistência do cadastro das férias oficiais e usufruto - [Peso 2]**<br>
+**22-Secretaria deseja que seja feito um Refactory no módulo Registrar frequências- [Peso 5]**<br>
+**23-Secretaria deseja que seja feito um Refactory no módulo Registrar Férias- [Peso 2]**<br>
+**24-Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de minhas férias de maneira mais simples - [Peso 3]**<br>
+**25-Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de Detalhe férias de maneira mais simples- [Peso 3]**<br>
+**26-Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de minhas frequências de maneira mais simples- [Peso 3]**<br>
+**27Secretaria deseja que seja adicionada a funcionalidade de deletar todos os registros de Detalhar frequências de maneira mais simples- [Peso 3]**<br>
+**28-Secretaria deseja que seja feito um Refactory no módulo Lista Geral de Férias- [Peso 3]**<br>
+**29-Secretaria deseja que seja feito um Refactory no módulo Ocorrências- [Peso 3]**<br>
+
+**Effort Sprint - 37 pontos**<br>
+
+**Issues que ficaram em aberto**<br>
+
+**Possível solicitar férias diferentes em períodos iguais**<br>
+#5 opened 17 days ago by pneduardo1989<br>
+
+**Registrar vários períodos de férias oficiais**<br>
+#2 opened 18 days ago by pneduardo1989<br> 
+
+**Link aplicação:** http://200.141.166.114:2017/backend/web/<br>
+**User para Login[CPF]:** 878.832.797-34<br>
+**Senha:** Utp102030<br>
