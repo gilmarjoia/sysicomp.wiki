@@ -648,3 +648,67 @@ A _Daily_ foi realizada no grupo do WhatsApp com o Time. Estamos finalizando a d
 <p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
 <p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
 <p>[Link para o Relatório de Testes da Sprint 03](https://drive.google.com/file/d/0B-Utmod0xzG3MUVpTmdHQlZ4U0k/view?usp=sharing)
+
+--------------------------------------------------------------------------------------------------
+
+## **Daily Meeting - 28-10-2017**
+
+**Meta:** Foi realizada a Daily Meeting 12
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da _Sprint_.
+
+### **Participantes e responsabilidades** 
+**Scrum Master:** Liliane Castro. <p> 
+**Desenvolvedores:** Gilmar Jóia, José Valente, Maurício Reis, Nikolas Rocha, Sandro Bessa, Vitor Sobrinho. <p> 
+**Tester:** Eduardo Nascimento.<p> 
+
+### **Alterações no planejamento inicial**
+A _Daily_ foi realizada no grupo do WhatsApp com o Time. Estamos finalizando a daily. 
+
+**Observações gerais:** 
+
+<p>Como tivemos a entrada de um novo integrante que cuidaria das Issues, então os integrantes do time focaram apenas em suas atividades, por ele não ter corrigido estamos trabalhando para fechar as 12 Issues abertas, com o time de desenvolvimento. As atividades foram concluídas e realizados os testes, 7 novas Issues foram abertas e 2 reabertas. 
+O time se esforçou bastante nesta Sprint, mas a medida que um comitava o código, aparecia um erro em outra parte da funcionalidade, esse é um problema que estamos enfrentando desde o início do projeto. Estamos nos esforçando para entregar o sistema com o mínimo de erros e esperamos conseguir.
+<p>
+
+**Eduardo Nascimento:**
+<p>[Ontem] - Realizou bateria de teste na aplicação, fez o relatório de teste, abriu e fechou algumas Issues.
+<p>[Hoje] -  Realizou bateria de teste na aplicação, fez o relatório de teste, abriu  algumas Issues.
+<p>[Impedimentos] - Nenhum. 
+
+**Gilmar Jóia:**
+<p>[Ontem] - Correção dos Issues #29, #32, #34 e #35.
+<p>[Hoje] -  Correção da Issue #24.
+<p>[Impedimentos] - Nenhum.
+
+**José Valente:**
+<p>[Ontem] - Colocou o filtro de mês na tela de detalhar  frequência. 
+<p>[Hoje] - Nada.
+<p>[Impedimentos] - Nenhum.
+
+**Maurício Reis:**
+<p>[Ontem] - Concluiu as atividades 20.2 e 20.4.
+<p>[Hoje] - Nada. 
+<p>[Impedimentos] - Nenhum.
+
+**Nikolas Rocha**
+<p>[Ontem] - 
+<p>[Hoje] - 
+<p>[Impedimentos] -
+
+**Sandro Bessa:**
+<p>[Ontem] - Nada.
+<p>[Hoje] - Nada.
+<p>[Impedimentos] - Se recuperando de doença.
+
+**Vitor Sobrinho:**
+<p>[Ontem] - Correção do relatório de férias.
+<p>[Hoje] - Entrega do relatório corrigido. 
+<p>[Impedimentos] - Virose.
+
+
+### **Anexo:** 
+<p>[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+<p>[Link para SprintBacklog do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1462522494)
+<p>[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+<p>[Link para o Relatório de Testes da Sprint 03](https://drive.google.com/file/d/0B-Utmod0xzG3MUVpTmdHQlZ4U0k/view?usp=sharing)
