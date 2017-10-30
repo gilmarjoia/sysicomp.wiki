@@ -9,8 +9,11 @@
 **Estratégia:** Quebramos as histórias criadas e definidas para a Sprint04 em atividades e delegamos para os responsáveis pela execução.
 
 **Participantes e responsabilidades**
+
 Scrum Master: Eduardo Nascimento.
+
 Desenvolvedores: Gilmar Jóia, José Valente, Maurício Reis, , Vitor Sobrinho.
+
 Tester: Liliane Castro, Sandro Bessa.
 
 **Alterações no planejamento inicial:**
