@@ -20,6 +20,8 @@ Tester: Liliane Castro, Sandro Bessa.
 
 **Observações gerais:**
 
+- SprintBacklog enviada aos professores. 
+
 **Anexo:**
 
 [Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
