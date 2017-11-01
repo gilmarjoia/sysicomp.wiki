@@ -46,6 +46,6 @@ Tester: Liliane Castro, Sandro Bessa.
 
 **Alterações no planejamento inicial**
 
-Farei as Dailys no grupo do whatsApp com o Time, pois o José, o Maurício e o Vitor não pagam disciplinas nas segundas, quartas e sexta com o restante de nós.
+Farei as Dailys no grupo do whatsApp com o Time, pois o José, o Maurício e o Vitor não pagam disciplinas nas segundas, quartas e sexta com o restante de nós. Foi acordado com o professor Awdren, que as dailys do time só serão realizadas a partir do dia 06/11  e que até lá o time estará facultado das atividades, conforme solicitado pelo scrum master.
 
 **Observações gerais:**
