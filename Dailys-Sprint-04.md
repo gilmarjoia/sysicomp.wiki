@@ -6,7 +6,7 @@
 
 **Meta:** Foi realizado o Sprint Planning da Sprint 04
 
-**Estratégia:** Quebramos as histórias criadas e definidas para a Sprint04 em atividades e delegamos para os responsáveis pela execução.
+**Estratégia:** Pontuamos a história nova, definimos as atividades que serão realizadas na Sprint04 (correção de bugs no projeto), delegamos para os responsáveis pela execução  e estabelecemos os parzos para a entrega das atividades distribuidas. 
 
 **Participantes e responsabilidades**
 
@@ -30,3 +30,22 @@ Tester: Liliane Castro, Sandro Bessa.
 
 ***
 
+### Daily Meeting - 31-10-2017
+
+**Meta:** Foi realizada a Daily Meeting 01
+
+**Estratégia:** Verificamos o que o time fez ontem, hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da Sprint.
+
+**Participantes e responsabilidades**
+
+**Scrum Master:** Eduardo Nascimento.
+
+**Desenvolvedores**:Gilmar Jóia, José Valente, Maurício Reis, Vitor Sobrinho.
+
+**Tester:** Sandro Bessa, Liliane Castro.
+
+**Alterações no planejamento inicial**
+
+Farei as Dailys no grupo do whatsApp com o Time, pois o José, o Maurício e o Vitor não pagam disciplinas nas segundas, quartas e sexta com o restante de nós.
+
+**Observações gerais:**
