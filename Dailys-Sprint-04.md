@@ -70,3 +70,57 @@ Farei as Dailys no grupo do whatsApp com o Time, pois o José, o Maurício e o V
 Durante a daily, foi discutido o projeto e concordamos em criar mais uma atividade, que se refere a editar e gerenciar frequência. conforme especificado Estória 35:"Eu como secretária desejo que seja mostrado todos os meses do ano da tela de editar e gerenciar frequências com objetivo de visualizar os registros do mês de minha escola independente se há ou não registros naquele mês selecionado".  
 
 **Observações gerais:**
+
+**Liliane Castro:**
+
+[Ontem] - nada
+
+[Hoje] - Fazer plano de testes
+
+[Impedimentos] - Nenhum.
+
+
+**Gilmar Jóia:**
+
+[Ontem] - Nada
+
+[Hoje] - Correção issue #2, #43, #34
+
+[Impedimentos] - Nenhum
+
+
+**José Valente:**
+
+[Ontem] - Correção issue#32
+
+[Hoje] - Vou trabalhar tarefa de ajustar o filtro da tela de detalhes de frequência e minhas frequência
+
+[Impedimentos] - Nenhum.
+
+
+**Maurício Reis:**
+
+[Ontem] - entendimento da issue #21
+
+[Hoje] - correção da issue #21
+
+[Impedimentos] - nenhum
+
+
+**Sandro Bessa:**
+
+[Ontem] - nada
+
+[Hoje] - Fazer plano de testes
+
+
+[Impedimentos] - nenhum 
+
+
+**Vitor Sobrinho:**
+
+[Ontem] - 
+
+[Hoje] - 
+
+[Impedimentos] - 
