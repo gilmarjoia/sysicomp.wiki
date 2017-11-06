@@ -49,3 +49,24 @@ Tester: Liliane Castro, Sandro Bessa.
 Farei as Dailys no grupo do whatsApp com o Time, pois o José, o Maurício e o Vitor não pagam disciplinas nas segundas, quartas e sexta com o restante de nós. Foi acordado com o professor Awdren, que as dailys do time só serão realizadas a partir do dia 06/11  e que até lá o time estará facultado das atividades, conforme solicitado pelo scrum master.
 
 **Observações gerais:**
+
+***
+### Daily Meeting - 06-11-2017
+
+**Meta:** Foi realizada a Daily Meeting 02
+
+**Estratégia:** Verificamos o que o time fez ontem, o que irão fazer hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da Sprint.
+
+**Participantes e responsabilidades**
+
+**Scrum Master:** Eduardo Nascimento.
+
+**Desenvolvedores**:Gilmar Jóia, José Valente, Maurício Reis, Vitor Sobrinho.
+
+**Tester:** Sandro Bessa, Liliane Castro.
+
+**Alterações no planejamento inicial**
+
+Durante a daily, foi discutido o projeto e concordamos em criar mais uma atividade, que se refere a editar e gerenciar frequência. conforme especificado Estória 35:"Eu como secretária desejo que seja mostrado todos os meses do ano da tela de editar e gerenciar frequências com objetivo de visualizar os registros do mês de minha escola independente se há ou não registros naquele mês selecionado".  
+
+**Observações gerais:**
