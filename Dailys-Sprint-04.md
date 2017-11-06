@@ -124,3 +124,10 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 [Hoje] - Correção da issue #44
 
 [Impedimentos] - nenhum
+
+[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+
+[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+[Link para SprintBacklog do projeto]
+(https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
