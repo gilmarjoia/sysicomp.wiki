@@ -119,8 +119,8 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 **Vitor Sobrinho:**
 
-[Ontem] - 
+[Ontem] - Começou a analisar o código pra entender como resolver a issue #44
 
-[Hoje] - 
+[Hoje] - Correção da issue #44
 
-[Impedimentos] - 
+[Impedimentos] - nenhum
