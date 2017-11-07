@@ -189,10 +189,9 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 **Sandro Bessa:**
 
-[Ontem] - -
+[Ontem] - Plano de testes e configuração da máquina
 
-[Hoje] - -
-
+[Hoje] - finalizar o plano de teste e iniciar a elaboração dos Casos de testes
 
 [Impedimentos] - nenhum 
 
