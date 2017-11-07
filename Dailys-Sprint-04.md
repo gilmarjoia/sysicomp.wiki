@@ -131,3 +131,83 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 [Link para SprintBacklog do projeto]
 (https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
+
+***
+### Daily Meeting - 07-11-2017
+
+**Meta:** Foi realizada a Daily Meeting 03
+
+**Estratégia:** Verificamos o que o time fez ontem, o que irão fazer hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da Sprint.
+
+**Participantes e responsabilidades**
+
+**Scrum Master:** Eduardo Nascimento.
+
+**Desenvolvedores**:Gilmar Jóia, José Valente, Maurício Reis, Vitor Sobrinho.
+
+**Tester:** Sandro Bessa, Liliane Castro.
+
+**Alterações no planejamento inicial**
+
+**Observações gerais:**
+
+**Liliane Castro:**
+
+[Ontem] - Plano de estes
+
+[Hoje] - Trabalhar nos casos de testes
+
+[Impedimentos] - Nenhum.
+
+
+**Gilmar Jóia:**
+
+[Ontem] - Iniciou issue #2, #43, #34
+
+[Hoje] - Finalizando a issue #34
+
+[Impedimentos] - Nenhum
+
+
+**José Valente:**
+
+[Ontem] -  Não consegui iniciar
+
+[Hoje] - Ajustando o filtro de meses do detalhe de frequências
+
+[Impedimentos] - Nenhum.
+
+
+**Maurício Reis:**
+
+[Ontem] - inicio da issue #21
+
+[Hoje] - desenvolvimento da issue #21
+
+[Impedimentos] - não tem como levar o notebook hoje pra aula
+
+
+**Sandro Bessa:**
+
+[Ontem] - -
+
+[Hoje] - -
+
+
+[Impedimentos] - nenhum 
+
+
+**Vitor Sobrinho:**
+
+[Ontem] - tentou esboçar algum código
+
+[Hoje] - fazendo o código, mas provavelmente de um jeito que não deveria ser feito (código na view)
+
+[Impedimentos] - Falta de conhecimento em PHP.
+
+[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+
+[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+[Link para SprintBacklog do projeto]
+(https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
