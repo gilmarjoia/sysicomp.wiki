@@ -210,3 +210,162 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 [Link para SprintBacklog do projeto]
 (https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
+
+***
+### Daily Meeting - 08-11-2017
+
+**Meta:** Foi realizada a Daily Meeting 04
+
+**Estratégia:** Verificamos o que o time fez ontem, o que irão fazer hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da Sprint.
+
+**Participantes e responsabilidades**
+
+**Scrum Master:** Eduardo Nascimento.
+
+**Desenvolvedores**:Gilmar Jóia, José Valente, Maurício Reis, Vitor Sobrinho.
+
+**Tester:** Sandro Bessa, Liliane Castro.
+
+**Alterações no planejamento inicial**
+
+**Observações gerais:**
+
+**Liliane Castro:**
+
+[Ontem] - Caso de teste. 
+
+[Hoje] - Esperando as entregas para testes
+
+[Impedimentos] - Nenhum.
+
+
+**Gilmar Jóia:**
+
+[Ontem] - terminei a atividade 34, iniciei a issue 43.
+
+[Hoje] - terminar a issue 43
+
+[Impedimentos] - Nenhum
+
+
+**José Valente:**
+
+[Ontem] -  Nada
+
+[Hoje] - Terminei o ajuste do filtro de meses nas telas de frequência 
+
+[Impedimentos] - Nenhum.
+
+
+**Maurício Reis:**
+
+[Ontem] - desenvolvimento issue #21 
+
+[Hoje] - conclusão issue #21 
+
+[Impedimentos] - falta de entendimento no conflito de datas e falta de tempo
+
+
+**Sandro Bessa:**
+
+[Ontem] - configuração maquina 
+
+[Hoje] -  casos de teste
+
+[Impedimentos] - Maquina reinstalação
+
+
+**Vitor Sobrinho:**
+
+[Ontem] - Comecei a mexer no código
+
+[Hoje] - Termino de fazer a lógica, estava tendo dificuldade em desabilitar os botões, mas já vi a maneira como vou fazer, só preciso corrigir a condição
+
+[Impedimentos] - Nenhum.
+
+[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+
+[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+[Link para SprintBacklog do projeto]
+(https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
+
+***
+### Daily Meeting - 09-11-2017
+
+**Meta:** Foi realizada a Daily Meeting 05
+
+**Estratégia:** Verificamos o que o time fez ontem, o que irão fazer hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da Sprint.
+
+**Participantes e responsabilidades**
+
+**Scrum Master:** Eduardo Nascimento.
+
+**Desenvolvedores**:Gilmar Jóia, José Valente, Maurício Reis, Vitor Sobrinho.
+
+**Tester:** Sandro Bessa, Liliane Castro.
+
+**Alterações no planejamento inicial**
+
+**Observações gerais:**
+
+**Liliane Castro:**
+
+[Ontem] - Nada
+
+[Hoje] - Fazer os testes
+
+[Impedimentos] - Estou fazendo trabalho de outra matéria.
+
+
+**Gilmar Jóia:**
+
+[Ontem] - terminar issue 43 
+
+[Hoje] - terminei a atividade hoje, iniciar a issue 2
+
+[Impedimentos] - gripe
+
+
+**José Valente:**
+
+[Ontem] -  Terminei a correção do filtro de meses
+
+[Hoje] - nada
+
+[Impedimentos] - Nenhum.
+
+
+**Maurício Reis:**
+
+[Ontem] - Terminei issue #21 
+
+[Hoje] - Esperando resultados dos testes  
+
+[Impedimentos] - nenhum
+
+
+**Sandro Bessa:**
+
+[Ontem] - preparação maquina
+
+[Hoje] - Hoje: começar os testes
+
+[Impedimentos] - nenhum 
+
+
+**Vitor Sobrinho:**
+
+[Ontem] - Terminei de resolver a issue #44
+
+[Hoje] - Aguardando resultados da equipe de testes
+
+[Impedimentos] - Nenhum.
+
+[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+
+[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+[Link para SprintBacklog do projeto]
+(https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
+
