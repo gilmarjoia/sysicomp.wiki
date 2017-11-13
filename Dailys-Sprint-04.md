@@ -369,3 +369,156 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 [Link para SprintBacklog do projeto]
 (https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
 
+***
+### Daily Meeting - 10-11-2017
+
+**Meta:** Foi realizada a Daily Meeting 05
+
+**Estratégia:** Verificamos o que o time fez ontem, o que irão fazer hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da Sprint.
+
+**Participantes e responsabilidades**
+
+**Scrum Master:** Eduardo Nascimento.
+
+**Desenvolvedores**:Gilmar Jóia, José Valente, Maurício Reis, Vitor Sobrinho.
+
+**Tester:** Sandro Bessa, Liliane Castro.
+
+**Alterações no planejamento inicial**
+
+**Observações gerais:**
+
+**Liliane Castro:**
+
+[Ontem] - Nada
+
+[Hoje] - Testes e cadastro de Issue.
+
+[Impedimentos] - Nenhum
+
+
+**Gilmar Jóia:**
+
+[Ontem] - terminei issue 43
+
+[Hoje] - Tentar codificar a issue 2
+
+[Impedimentos] - trabalho de outra matéria.
+
+**José Valente:**
+
+[Ontem] -  Nada
+
+[Hoje] - nada
+
+[Impedimentos] - Nenhum.
+
+
+**Maurício Reis:**
+
+[Ontem] - Nada
+
+[Hoje] - análise do que revisar
+
+[Impedimentos] - nenhum
+
+
+**Sandro Bessa:**
+
+[Ontem] - Nada
+
+[Hoje] - Nada
+
+[Impedimentos] - está com problemas em cálculo 2 e com foco nela.
+
+**Vitor Sobrinho:**
+
+[Ontem] - Nada
+
+[Hoje] - Revisei algumas funcionalidades do sistema
+
+[Impedimentos] - Nenhum.
+
+[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+
+[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+[Link para SprintBacklog do projeto]
+(https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
+
+***
+### Daily Meeting - 13-11-2017
+
+**Meta:** Foi realizada a Daily Meeting 05
+
+**Estratégia:** Verificamos o que o time fez ontem, o que irão fazer hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da Sprint.
+
+**Participantes e responsabilidades**
+
+**Scrum Master:** Eduardo Nascimento.
+
+**Desenvolvedores**:Gilmar Jóia, José Valente, Maurício Reis, Vitor Sobrinho.
+
+**Tester:** Sandro Bessa, Liliane Castro.
+
+**Alterações no planejamento inicial**
+
+**Observações gerais:**
+
+**Liliane Castro:**
+
+[Ontem] - Nada
+
+[Hoje] - Esperar algum novo commit para testar.
+
+[Impedimentos] - Nenhum
+
+
+**Gilmar Jóia:**
+
+[Ontem] - terminei issue 43
+
+[Hoje] - Tentar codificar a issue 2
+
+[Impedimentos] - trabalho de outra matéria.
+
+**José Valente:**
+
+[Ontem] -  Nada
+
+[Hoje] - Verificando as issues.
+
+[Impedimentos] - Nenhum.
+
+
+**Maurício Reis:**
+
+[Ontem] - Nada
+
+[Hoje] - verificar alguma issue direcionada o que desenvolvi
+
+[Impedimentos] - nenhum
+
+
+**Sandro Bessa:**
+
+[Ontem] - Nada
+
+[Hoje] - Nada
+
+[Impedimentos] - está com problemas em cálculo 2 e com foco nela.
+
+**Vitor Sobrinho:**
+
+[Ontem] - Nada
+
+[Hoje] - Olhar as issues recentemente criadas
+
+[Impedimentos] - Nenhum.
+
+[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+
+[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+[Link para SprintBacklog do projeto]
+(https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
