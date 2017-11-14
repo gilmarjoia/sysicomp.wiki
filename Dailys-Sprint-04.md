@@ -372,7 +372,7 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 ***
 ### Daily Meeting - 10-11-2017
 
-**Meta:** Foi realizada a Daily Meeting 05
+**Meta:** Foi realizada a Daily Meeting 06
 
 **Estratégia:** Verificamos o que o time fez ontem, o que irão fazer hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da Sprint.
 
@@ -449,7 +449,7 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 ***
 ### Daily Meeting - 13-11-2017
 
-**Meta:** Foi realizada a Daily Meeting 05
+**Meta:** Foi realizada a Daily Meeting 07
 
 **Estratégia:** Verificamos o que o time fez ontem, o que irão fazer hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da Sprint.
 
@@ -525,7 +525,7 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 ***
 ### Daily Meeting - 13-11-2017
 
-**Meta:** Foi realizada a Daily Meeting 05
+**Meta:** Foi realizada a Daily Meeting 08
 
 **Estratégia:** Verificamos o que o time fez ontem, o que irão fazer hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da Sprint.
 
