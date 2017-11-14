@@ -522,3 +522,79 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 [Link para SprintBacklog do projeto]
 (https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
+***
+### Daily Meeting - 13-11-2017
+
+**Meta:** Foi realizada a Daily Meeting 05
+
+**Estratégia:** Verificamos o que o time fez ontem, o que irão fazer hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da Sprint.
+
+**Participantes e responsabilidades**
+
+**Scrum Master:** Eduardo Nascimento.
+
+**Desenvolvedores**:Gilmar Jóia, José Valente, Maurício Reis, Vitor Sobrinho.
+
+**Tester:** Sandro Bessa, Liliane Castro.
+
+**Alterações no planejamento inicial**
+
+**Observações gerais:**
+
+**Liliane Castro:**
+
+[Ontem] - Nada
+
+[Hoje] - Teste
+
+[Impedimentos] - Nenhum
+
+
+**Gilmar Jóia:**
+
+[Ontem] - codificou a parte de permitir só 3 pedidos de férias
+
+[Hoje] - tentar terminar a parte de permitir os dias restantes para ou segundo ou terceiro pedido
+
+[Impedimentos] - nenhum
+
+**José Valente:**
+
+[Ontem] -  corrigiu a issue 45
+
+[Hoje] - nada
+
+[Impedimentos] - Nenhum.
+
+
+**Maurício Reis:**
+
+[Ontem] - nada
+
+[Hoje] - nada
+
+[Impedimentos] - está com compromisso de ir em uma reunião de outra matéria.
+
+
+**Sandro Bessa:**
+
+[Ontem] - Nada
+
+[Hoje] - 
+
+[Impedimentos] - 
+
+**Vitor Sobrinho:**
+
+[Ontem] - revisou o código
+
+[Hoje] - ajudou na resolução da issue 45
+
+[Impedimentos] - Nenhum.
+
+[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+
+[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+[Link para SprintBacklog do projeto]
+(https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
