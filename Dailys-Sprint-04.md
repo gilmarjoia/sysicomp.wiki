@@ -473,14 +473,14 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 [Impedimentos] - Nenhum
 
+**Gilmar**
 
-**Gilmar Jóia:**
+[Ontem] -nada
 
-[Ontem] - terminei issue 43
+[Hoje] - terminar a issue 2
 
-[Hoje] - Tentar codificar a issue 2
+[Impedimentos] - ficou doente e tomando remédio que o dopa.
 
-[Impedimentos] - trabalho de outra matéria.
 
 **José Valente:**
 
@@ -502,11 +502,11 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 **Sandro Bessa:**
 
-[Ontem] - Nada
+[Ontem] - nada
 
-[Hoje] - Nada
+[Hoje] - teste
 
-[Impedimentos] - está com problemas em cálculo 2 e com foco nela.
+[Impedimentos] - ambiente do sandro não tava disponivel(scrum disponibilizou ambiente). 
 
 **Vitor Sobrinho:**
 
@@ -523,7 +523,7 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 [Link para SprintBacklog do projeto]
 (https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
 ***
-### Daily Meeting - 13-11-2017
+### Daily Meeting - 14-11-2017
 
 **Meta:** Foi realizada a Daily Meeting 08
 
@@ -571,18 +571,18 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 [Ontem] - nada
 
-[Hoje] - nada
+[Hoje] - revisar o código
 
 [Impedimentos] - está com compromisso de ir em uma reunião de outra matéria.
 
 
 **Sandro Bessa:**
 
-[Ontem] - Nada
+[Ontem] - teste
 
-[Hoje] - 
+[Hoje] - teste
 
-[Impedimentos] - 
+[Impedimentos] - nenhum 
 
 **Vitor Sobrinho:**
 
