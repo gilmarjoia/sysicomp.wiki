@@ -600,7 +600,7 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 (https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
 
 ***
-### Daily Meeting - 15-11-2017
+### Daily Meeting - 16-11-2017
 
 **Meta:** Foi realizada a Daily Meeting 09
 
@@ -668,6 +668,160 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 [Hoje] - nada
 
 [Impedimentos] - Trabalhos urgentes de outras matérias
+
+[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+
+[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+[Link para SprintBacklog do projeto]
+(https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
+
+***
+### Daily Meeting - 17-11-2017
+
+**Meta:** Foi realizada a Daily Meeting 10
+
+**Estratégia:** Verificamos o que o time fez ontem, o que irão fazer hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da Sprint.
+
+**Participantes e responsabilidades**
+
+**Scrum Master:** Eduardo Nascimento.
+
+**Desenvolvedores**:Gilmar Jóia, José Valente, Maurício Reis, Vitor Sobrinho.
+
+**Tester:** Sandro Bessa, Liliane Castro.
+
+**Alterações no planejamento inicial**
+
+**Observações gerais:**
+
+**Liliane Castro:**
+
+[Ontem] - Nada
+
+[Hoje] - Teste
+
+[Impedimentos] - Nenhum
+
+
+**Gilmar Jóia:**
+
+[Ontem] - terminei issue 2
+
+[Hoje] - ajustei issue 2
+
+[Impedimentos] - nenhum
+
+**José Valente:**
+
+[Ontem] -  nada
+
+[Hoje] - nada
+
+[Impedimentos] - Nenhum.
+
+
+**Maurício Reis:**
+
+[Ontem] - nada
+
+[Hoje] - nada
+
+[Impedimentos] - Nenhum.
+
+
+**Sandro Bessa:**
+
+[Ontem] - nada
+
+[Hoje] - teste issue 2
+
+[Impedimentos] - nenhum 
+
+**Vitor Sobrinho:**
+
+[Ontem] - nada
+
+[Hoje] - nada
+
+[Impedimentos] - Trabalhos urgentes de outras matérias
+
+[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+
+[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+[Link para SprintBacklog do projeto]
+(https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
+
+***
+### Daily Meeting - 21-11-2017
+
+**Meta:** Foi realizada a Daily Meeting 11
+
+**Estratégia:** Verificamos o que o time fez ontem, o que irão fazer hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da Sprint.
+
+**Participantes e responsabilidades**
+
+**Scrum Master:** Eduardo Nascimento.
+
+**Desenvolvedores**:Gilmar Jóia, José Valente, Maurício Reis, Vitor Sobrinho.
+
+**Tester:** Sandro Bessa, Liliane Castro.
+
+**Alterações no planejamento inicial**
+
+**Observações gerais:**
+
+**Liliane Castro:**
+
+[Ontem] - Nada
+
+[Hoje] - Teste de issue
+
+[Impedimentos] - Nenhum
+
+
+**Gilmar Jóia:**
+
+[Ontem] - nada
+
+[Hoje] - nada
+
+[Impedimentos] - nenhum
+
+**José Valente:**
+
+[Ontem] -  nada
+
+[Hoje] - nada
+
+[Impedimentos] - Nenhum.
+
+
+**Maurício Reis:**
+
+[Ontem] - nada
+
+[Hoje] - nada
+
+[Impedimentos] - Nenhum.
+
+
+**Sandro Bessa:**
+
+[Ontem] - nada
+
+[Hoje] - nada
+
+[Impedimentos] - nenhum 
+
+**Vitor Sobrinho:**
+
+[Ontem] - nada
+
+[Hoje] - nada
+
+[Impedimentos] - nenhum
 
 [Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
 
