@@ -886,7 +886,7 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 **Sandro Bessa:**
 
-[Ontem] - nada
+[Ontem] - Correção da issue
 
 [Hoje] - nada
 
@@ -1040,9 +1040,9 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 **Sandro Bessa:**
 
-[Ontem] - nada**
+[Ontem] - analisou a documentação 
 
-[Hoje] - nada**
+[Hoje] - comecei a mapear os pontos de mudança 
 
 [Impedimentos] - nenhum 
 
@@ -1060,3 +1060,80 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 [Link para SprintBacklog do projeto]
 (https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
+
+***
+### Daily Meeting - 27-11-2017
+
+**Meta:** Foi realizada a Daily Meeting 14
+
+**Estratégia:** Verificamos o que o time fez ontem, o que irão fazer hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da Sprint.
+
+**Participantes e responsabilidades**
+
+**Scrum Master:** Eduardo Nascimento.
+
+**Desenvolvedores**:Gilmar Jóia, José Valente, Maurício Reis, Vitor Sobrinho.
+
+**Tester:** Sandro Bessa, Liliane Castro.
+
+**Alterações no planejamento inicial**
+
+**Observações gerais:**
+
+**Liliane Castro:**
+
+[Ontem] - Nada**
+
+[Hoje] - Nada**
+
+[Impedimentos] - Nenhum
+
+
+**Gilmar Jóia:**
+
+[Ontem] - nada**
+
+[Hoje] - nada**
+
+[Impedimentos] - nenhum
+
+**José Valente:**
+
+[Ontem] -  nada**
+
+[Hoje] - nada**
+
+[Impedimentos] - Nenhum.
+
+
+**Maurício Reis:**
+
+[Ontem] - nada**
+
+[Hoje] - nada**
+
+[Impedimentos] - Nenhum.
+
+
+**Sandro Bessa:**
+
+[Ontem] - nada 
+
+[Hoje] - começar a mudar a documentação 
+
+[Impedimentos] - nenhum
+
+**Vitor Sobrinho:**
+
+[Ontem] - nada**
+
+[Hoje] - Comentar o Código**
+
+[Impedimentos] - nenhum
+
+[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+
+[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+[Link para SprintBacklog do projeto]
+(https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)1
