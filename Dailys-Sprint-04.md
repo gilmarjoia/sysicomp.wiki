@@ -1005,37 +1005,36 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 **Liliane Castro:**
 
-[Ontem] - Nada**
+[Ontem] - Nada
 
-[Hoje] - Nada**
+[Hoje] - Nada
 
-[Impedimentos] - Nenhum
-
+[Impedimentos] - Fazendo trabalho de outra matéria
 
 **Gilmar Jóia:**
 
-[Ontem] - nada**
+[Ontem] - nada
 
-[Hoje] - nada**
+[Hoje] - nada
 
 [Impedimentos] - nenhum
 
 **José Valente:**
 
-[Ontem] -  nada**
+[Ontem] -  nada
 
-[Hoje] - nada**
+[Hoje] - nada
 
 [Impedimentos] - Nenhum.
 
 
 **Maurício Reis:**
 
-[Ontem] - nada**
+[Ontem] - nada
 
-[Hoje] - nada**
+[Hoje] - nada
 
-[Impedimentos] - Nenhum.
+[Impedimentos] - revisão para o ENADE.
 
 
 **Sandro Bessa:**
@@ -1048,11 +1047,11 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 **Vitor Sobrinho:**
 
-[Ontem] - nada**
+[Ontem] - nada
 
-[Hoje] - Comentar o Código**
+[Hoje] - nada
 
-[Impedimentos] - nenhum
+[Impedimentos] - Problemas no trabalho
 
 [Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
 
@@ -1082,37 +1081,37 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 **Liliane Castro:**
 
-[Ontem] - Nada**
+[Ontem] - Nada
 
-[Hoje] - Nada**
+[Hoje] - Iniciar as atividades de correção da documentação.
 
 [Impedimentos] - Nenhum
 
 
 **Gilmar Jóia:**
 
-[Ontem] - nada**
+[Ontem] - nada
 
-[Hoje] - nada**
+[Hoje] -  comentar código
 
 [Impedimentos] - nenhum
 
 **José Valente:**
 
-[Ontem] -  nada**
+[Ontem] -  nada
 
-[Hoje] - nada**
+[Hoje] - Comentar o código
 
 [Impedimentos] - Nenhum.
 
 
 **Maurício Reis:**
 
-[Ontem] - nada**
+[Ontem] - nada
 
-[Hoje] - nada**
+[Hoje] -  fazer o índice do menu ajuda
 
-[Impedimentos] - Nenhum.
+[Impedimentos] - Fazendo trabalho de outra matéria.
 
 
 **Sandro Bessa:**
@@ -1125,9 +1124,9 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 **Vitor Sobrinho:**
 
-[Ontem] - nada**
+[Ontem] - nada
 
-[Hoje] - Comentar o Código**
+[Hoje] - Comentar o Código
 
 [Impedimentos] - nenhum
 
