@@ -1135,4 +1135,81 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 [Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
 
 [Link para SprintBacklog do projeto]
-(https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)1
+(https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
+
+***
+### Daily Meeting - 28-11-2017
+
+**Meta:** Foi realizada a Daily Meeting 15
+
+**Estratégia:** Verificamos o que o time fez ontem, o que irão fazer hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da Sprint.
+
+**Participantes e responsabilidades**
+
+**Scrum Master:** Eduardo Nascimento.
+
+**Desenvolvedores**:Gilmar Jóia, José Valente, Maurício Reis, Vitor Sobrinho.
+
+**Tester:** Sandro Bessa, Liliane Castro.
+
+**Alterações no planejamento inicial**
+
+**Observações gerais:**
+
+**Liliane Castro:**
+
+[Ontem] - Iniciei a correção da documentação e abri Issues.
+
+[Hoje] - Nada
+
+[Impedimentos] - Prova de outra disciplina.
+
+
+**Gilmar Jóia:**
+
+[Ontem] - nada**
+
+[Hoje] -  comentar código**
+
+[Impedimentos] - nenhum**
+
+**José Valente:**
+
+[Ontem] -  nada**
+
+[Hoje] - Comentar o código**
+
+[Impedimentos] - Nenhum.**
+
+
+**Maurício Reis:**
+
+[Ontem] - nada**
+
+[Hoje] -  fazer o índice do menu ajuda**
+
+[Impedimentos] - Fazendo trabalho de outra matéria.**
+
+
+**Sandro Bessa:**
+
+[Ontem] - nada **
+
+[Hoje] - começar a mudar a documentação **
+
+[Impedimentos] - nenhum**
+
+**Vitor Sobrinho:**
+
+[Ontem] - Terminei de comentar a parte que fiz do código
+
+[Hoje] - Nada, até o momento
+
+[Impedimentos] - Trabalho
+
+[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+
+[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+[Link para SprintBacklog do projeto]
+(https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
