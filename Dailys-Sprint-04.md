@@ -1167,19 +1167,19 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 **Gilmar Jóia:**
 
-[Ontem] - nada**
+[Ontem] - nada
 
-[Hoje] -  comentar código**
+[Hoje] -  corrigir o editar ferias issue
 
-[Impedimentos] - nenhum**
+[Impedimentos] - nenhum
 
 **José Valente:**
 
-[Ontem] -  nada**
+[Ontem] -  nada
 
-[Hoje] - Comentar o código**
+[Hoje] - Corrigindo issue de categoria do servidor
 
-[Impedimentos] - Nenhum.**
+[Impedimentos] - Nenhum.
 
 
 **Maurício Reis:**
