@@ -1184,20 +1184,20 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 **Maurício Reis:**
 
-[Ontem] - nada**
+[Ontem] - construindo o manual
 
-[Hoje] -  fazer o índice do menu ajuda**
+[Hoje] -  continuar no manual e comentar algum código
 
-[Impedimentos] - Fazendo trabalho de outra matéria.**
+[Impedimentos] - apresentações de outras disciplinas
 
 
 **Sandro Bessa:**
 
-[Ontem] - nada **
+[Ontem] - Iniciou a correção da documentação
 
-[Hoje] - começar a mudar a documentação **
+[Hoje] - Continuar a correção da documentação
 
-[Impedimentos] - nenhum**
+[Impedimentos] - Estudando para prova de calculo 2 e PBD.
 
 **Vitor Sobrinho:**
 
