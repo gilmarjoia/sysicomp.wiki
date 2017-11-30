@@ -1213,3 +1213,80 @@ Durante a daily, foi discutido o projeto e concordamos em criar mais uma ativida
 
 [Link para SprintBacklog do projeto]
 (https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
+
+***
+### Daily Meeting - 29-11-2017
+
+**Meta:** Foi realizada a Daily Meeting 15
+
+**Estratégia:** Verificamos o que o time fez ontem, o que irão fazer hoje e se tiveram algum impedimento, alinhamentos pontuais de como procederemos ao longo da Sprint.
+
+**Participantes e responsabilidades**
+
+**Scrum Master:** Eduardo Nascimento.
+
+**Desenvolvedores**:Gilmar Jóia, José Valente, Maurício Reis, Vitor Sobrinho.
+
+**Tester:** Sandro Bessa, Liliane Castro.
+
+**Alterações no planejamento inicial**
+
+**Observações gerais:**
+
+**Liliane Castro:**
+
+[Ontem] - Corrigi os casos de uso e verifiquei as issues
+
+[Hoje] - Testei issues
+
+[Impedimentos] - Nenhum
+
+
+**Gilmar Jóia:**
+
+[Ontem] - 
+
+[Hoje] -  
+
+[Impedimentos] - 
+
+**José Valente:**
+
+[Ontem] -  Corrigi a issue #47
+
+[Hoje] - Corrigi falhas na edição e cadastro de ferias e a acrescentei a opção de ocultar nomes do relatório de frequência 
+
+[Impedimentos] - Nenhum
+
+
+**Maurício Reis:**
+
+[Ontem] - nada
+
+[Hoje] -  reunião com a Mary 
+
+[Impedimentos] - nenhum
+
+
+**Sandro Bessa:**
+
+[Ontem] - 
+
+[Hoje] - 
+
+[Impedimentos] - 
+
+**Vitor Sobrinho:**
+
+[Ontem] - Nada
+
+[Hoje] - Nada 
+
+[Impedimentos] - Nenhum
+
+[Link para o Board do projeto](https://trello.com/b/AxiRGa9x/atividades)
+
+[Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
+
+[Link para SprintBacklog do projeto]
+(https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1136372515)
