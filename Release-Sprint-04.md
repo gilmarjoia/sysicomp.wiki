@@ -89,4 +89,4 @@ Anexo:
 
 [Link para o gráfico Burndown do projeto](https://docs.google.com/spreadsheets/d/1nrHsj5vSb6fFEzVUezG9oCOh7PDCCuLw1om2rZKdeYY/edit#gid=1036417463)
 
-[Link para o Relatório de Testes da Sprint 04](https://drive.google.com/drive/u/0/folders/0B-Utmod0xzG3MjBTeDVQUGRQMVE)
+[Link para o Relatório de Testes da Sprint 04](https://docs.google.com/spreadsheets/d/1LLkT1ogtiE-qpnayUSpaJYc90plND1skG1bHB23HLAo/edit#gid=915416184)
