@@ -1,6 +1,6 @@
 Sprint Review - 30-11-2017
 
-Meta: Foi realizada a Sprint Review do Projeto - Sprint03
+Meta: Foi realizada a Sprint Review do Projeto - Sprint04
 
 Estratégia: Verificamos as entregas realizadas pelo time, Issues gerados e resolvidos.
 
