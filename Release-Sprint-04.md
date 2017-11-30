@@ -21,6 +21,7 @@ Foram estabelecido que faríamos um menu ajuda contendo um manual de instruçõe
 A quantidades de Issues abertas ao longo da Sprint foram 8 sendo 5 que já vinham de outras sprints e mais 3 que foram detectadas nessa sprint.
 
 Observações gerais:
+
 Impedimentos:
 
 Por se tratar de final de período todos os membros do grupo ficamos focados em outras disciplinas deixando o sistema um pouco de lado, pois desde do início do desenvolvimento do projeto dedicamos muito tempo o para esse projeto deixando as outras disciplinas de lado, o que possibilitou adiantar bastante o projeto e deixar essa última sprint para correção de issues e ajustes finais, com isso conseguimos entregar tudo o que foi prometido no início do projeto.   
@@ -34,10 +35,15 @@ Estórias entregues:
 
 Effort Sprint - 13 pontos (Estórias + 5 issues de sprints passadas)
 
+
 Quantidade de Issues
+
 Abertas: 8
+
 Corrigidas: 8
+
 Não corrigidas: 0
+
 
 Issues listadas
 
@@ -66,10 +72,13 @@ A categoria em que os TAD estão aparece como Professor, quando vai visualizar a
 #47 by LilianeCastro was closed 2 days ago  
 
 Status da release: Aprovada para entrega. Por: Liliane e Sandro.
+
 Validação com o cliente realizada.
 
 Link aplicação: http://200.141.166.114:2017/backend/web/
+
 User para Login[CPF]: 878.832.797-34
+
 Senha: Utp102030
 
 Anexo:
